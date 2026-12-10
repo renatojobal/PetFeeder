@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- PetFeeder UI shell. web/build.py inlines app.css, icons.js and app.js into this file and gzips the result
+     to micropython/www/index.html.gz. Opened straight from web/src it also works against any server that
+     serves these four files next to the API. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#17120e">
+<meta name="format-detection" content="telephone=no">
+<title>PetFeeder</title>
+<!-- An empty icon stops the browser from asking the feeder for /favicon.ico -->
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app" class="app"><div class="screen-error"><div class="spinner"></div></div></div>
+<div id="ov" class="layer" hidden></div>
+<div id="sn" class="layer snackbar-host" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">PetFeeder needs JavaScript. Turn it on in your browser and reload this page.</p></noscript>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
