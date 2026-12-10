@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "name": "Quiet Appliance",
+  "rationale": "Calm and minimal: reads like the display of a well-made appliance, numbers first.",
+  "themes": [
+   "dark"
+  ]
+ },
+ "primitives": {
+  "color": {
+   "red": {
+    "100": "#fde3e1",
+    "300": "#f4a29b",
+    "800": "#7a1810",
+    "900": "#4d0f0a"
+   },
+   "amber": {
+    "100": "#fdf0d0",
+    "300": "#f2c46b",
+    "800": "#6b4a07",
+    "900": "#3d2a04"
+   },
+   "green": {
+    "100": "#dcf3e2",
+    "300": "#86d19c",
+    "800": "#1d5631",
+    "900": "#10331c"
+   },
+   "blue": {
+    "100": "#dde9fb",
+    "300": "#93b8ef",
+    "800": "#1b3f73",
+    "900": "#0f2645"
+   },
+   "neutral": {
+    "100": "#e6eaee",
+    "300": "#b6c0ca",
+    "400": "#8d98a3",
+    "700": "#363d44",
+    "800": "#23282d",
+    "850": "#1b1f23",
+    "900": "#15181b",
+    "950": "#0f1113"
+   },
+   "mint": {
+    "100": "#dcf3e8",
+    "200": "#b7e4d0",
+    "300": "#8fd3b6",
+    "600": "#1a6e50",
+    "800": "#1c4a39",
+    "900": "#0e2d22"
+   }
+  }
+ },
+ "color": {
+  "dark": {
+   "background": "{neutral.950}",
+   "on-background": "{neutral.100}",
+   "surface": "{neutral.900}",
+   "on-surface": "{neutral.100}",
+   "on-surface-variant": "{neutral.300}",
+   "surface-container": "{neutral.850}",
+   "surface-container-high": "{neutral.800}",
+   "outline": "{neutral.400}",
+   "outline-variant": "{neutral.700}",
+   "primary": "{mint.300}",
+   "on-primary": "{mint.900}",
+   "primary-container": "{mint.800}",
+   "on-primary-container": "{mint.100}",
+   "error": "{red.300}",
+   "on-error": "{red.900}",
+   "error-container": "{red.800}",
+   "on-error-container": "{red.100}",
+   "warning-container": "{amber.800}",
+   "on-warning-container": "{amber.100}",
+   "success-container": "{green.800}",
+   "on-success-container": "{green.100}",
+   "info-container": "{blue.800}",
+   "on-info-container": "{blue.100}",
+   "inverse-surface": "{neutral.100}",
+   "on-inverse-surface": "{neutral.900}",
+   "inverse-primary": "{mint.600}",
+   "focus-ring": "{mint.200}",
+   "scrim": "#000000"
+  }
+ },
+ "contrast": [
+  {
+   "fg": "on-surface-variant",
+   "bg": [
+    "surface-container",
+    "surface-container-high"
+   ],
+   "use": "text"
+  },
+  {
+   "fg": "primary",
+   "bg": [
+    "background",
+    "surface-container"
+   ],
+   "use": "text"
+  }
+ ],
+ "font": {
+  "display": {
+   "family": "ui-monospace",
+   "fallback": "'SF Mono', Menlo, Consolas, 'Roboto Mono', monospace"
+  },
+  "body": {
+   "family": "system-ui",
+   "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  }
+ },
+ "type": {
+  "display": {
+   "font": "display",
+   "size": 40,
+   "line": 44,
+   "weight": 500,
+   "tracking": -1
+  },
+  "headline": {
+   "font": "body",
+   "size": 22,
+   "line": 28,
+   "weight": 500,
+   "tracking": 0
+  },
+  "title": {
+   "font": "body",
+   "size": 16,
+   "line": 24,
+   "weight": 600,
+   "tracking": 0.6
+  },
+  "title-sm": {
+   "font": "body",
+   "size": 15,
+   "line": 22,
+   "weight": 600,
+   "tracking": 0
+  },
+  "body": {
+   "font": "body",
+   "size": 15,
+   "line": 22,
+   "weight": 400,
+   "tracking": 0
+  },
+  "body-sm": {
+   "font": "body",
+   "size": 13,
+   "line": 18,
+   "weight": 400,
+   "tracking": 0
+  },
+  "label": {
+   "font": "body",
+   "size": 12,
+   "line": 16,
+   "weight": 600,
+   "tracking": 0.9
+  },
+  "caption": {
+   "font": "body",
+   "size": 12,
+   "line": 16,
+   "weight": 500,
+   "tracking": 0.6
+  }
+ },
+ "space": {
+  "1": 4,
+  "2": 8,
+  "3": 12,
+  "4": 16,
+  "5": 20,
+  "6": 24,
+  "8": 32,
+  "10": 40,
+  "12": 48
+ },
+ "radius": {
+  "sm": 2,
+  "md": 4,
+  "lg": 6,
+  "xl": 8,
+  "full": 9999
+ },
+ "size": {
+  "control": 48,
+  "touch": 48
+ },
+ "elevation": {
+  "dark": {
+   "1": "0 1px 2px rgba(0,0,0,.5)",
+   "2": "0 4px 12px rgba(0,0,0,.55)",
+   "3": "0 10px 30px rgba(0,0,0,.6)"
+  }
+ },
+ "icons": {
+  "set": "lucide",
+  "version": "0.460.0",
+  "stroke": 1.5
+ }
+}

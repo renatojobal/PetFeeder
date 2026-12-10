@@ -1,0 +1,77 @@
+/* Shared pieces of the Home screen */
+.home .topbar { background: transparent; min-height: 56px; padding: 0 var(--space-4); }
+.home .topbar .title { padding: 0; font: var(--type-title-sm); }
+.conn { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--type-caption); color: var(--color-on-surface-variant); }
+.conn svg { width: 14px; height: 14px; }
+.home .content { display: flex; flex-direction: column; gap: var(--space-5); padding-top: 0; }
+.hero h1 { margin: var(--space-1) 0 var(--space-3); font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.hero h1 em { font-style: normal; color: var(--color-primary); }
+.eyebrow, .sub { margin: 0; color: var(--color-on-surface-variant); }
+.eyebrow { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.sec { margin: 0 0 var(--space-1); font: var(--type-label); letter-spacing: var(--type-label-tracking); color: var(--color-on-surface-variant); }
+.today .list-item { padding-left: 0; padding-right: 0; }
+.today .time { width: 80px; flex: none; font: var(--type-title-sm); }
+.today .next .time { color: var(--color-on-surface-variant); }
+.today .next-tag { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.today [data-icon], .today .list-item > svg { color: var(--color-on-surface-variant); }
+.feedpanel { display: grid; gap: var(--space-3); padding: var(--space-4); background: var(--color-surface-container); }
+.portion { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.plabel { font: var(--type-title-sm); }
+.stepper { display: flex; align-items: center; gap: var(--space-2); }
+.stepper .icon-btn { box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.stepper .val { min-width: 44px; text-align: center; font: var(--type-headline); }
+.btn.feed { min-height: 64px; font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.feedstatus { display: grid; gap: 2px; }
+.feedstatus strong { font: var(--type-title-sm); }
+.bar { height: 8px; border-radius: var(--radius-full); background: var(--color-outline-variant); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--color-primary); }
+.spec-static { position: static; }
+.spec-col { display: grid; gap: var(--space-3); width: 320px; align-content: start; }
+
+/* A · Warm Bowl */
+.opt-a .kibbles { display: flex; gap: 6px; margin-bottom: var(--space-3); }
+.opt-a .kibbles span { width: 26px; height: 14px; border-radius: var(--radius-full); background: var(--color-primary); }
+.opt-a .kibbles span.off { background: var(--color-surface-container-high); }
+.opt-a .today { background: var(--color-surface-container); border-radius: var(--radius-lg); padding: var(--space-3) var(--space-4) var(--space-1); }
+.opt-a .feedpanel { margin: 0 var(--space-3) var(--space-3); border-radius: var(--radius-xl); background: var(--color-surface-container-high); }
+.opt-a .bottom-nav { background: var(--color-background); }
+
+/* B · Quiet Appliance */
+.opt-b .eyebrow, .opt-b .sec, .opt-b .stats dt, .opt-b .btn, .opt-b .plabel, .opt-b .tag { text-transform: uppercase; }
+.opt-b .plabel { font: var(--type-label); letter-spacing: var(--type-label-tracking); color: var(--color-on-surface-variant); }
+.opt-b .stats { display: grid; grid-template-columns: 1fr 1fr 1.4fr; margin: var(--space-3) 0 0; border-top: 1px solid var(--color-outline-variant); border-bottom: 1px solid var(--color-outline-variant); }
+.opt-b .stats div { padding: var(--space-3) 0 var(--space-3) var(--space-3); border-left: 1px solid var(--color-outline-variant); }
+.opt-b .stats div:first-child { border-left: 0; padding-left: 0; }
+.opt-b .stats dt { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); color: var(--color-on-surface-variant); }
+.opt-b .stats dd { margin: var(--space-1) 0 0; font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-b .stats div:last-child dd { color: var(--color-primary); }
+.opt-b .today .time, .opt-b .list-item .num { font-family: var(--font-display); }
+.opt-b .feedpanel { background: var(--color-background); border-top: 1px solid var(--color-outline-variant); }
+.opt-b .btn { border-radius: var(--radius-md); }
+.opt-b .seg5 { display: grid; grid-template-columns: repeat(5, 44px); gap: var(--space-1); }
+.opt-b .seg5 button { height: 44px; border: 0; border-radius: var(--radius-sm); background: transparent; box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); font: var(--type-title-sm); font-family: var(--font-display); cursor: pointer; }
+.opt-b .seg5 button[aria-pressed="true"] { background: var(--color-primary); color: var(--color-on-primary); box-shadow: none; }
+.opt-b .bottom-nav { background: var(--color-background); border-top: 1px solid var(--color-outline-variant); }
+.opt-b .bottom-nav .ind { border-radius: var(--radius-sm); }
+.opt-b .bar { height: 4px; border-radius: 0; }
+.opt-b .card, .opt-b .dialog { box-shadow: inset 0 0 0 1px var(--color-outline-variant); }
+
+/* C · Dinner Bell */
+.opt-c .hero { display: flex; align-items: center; gap: var(--space-4); }
+.opt-c .bignum { font-family: var(--font-display); font-weight: 700; font-size: 120px; line-height: .85; color: var(--color-primary); }
+.opt-c .hero h1 { font: var(--type-headline); margin: 2px 0 var(--space-1); }
+.opt-c .eyebrow { color: var(--color-tertiary); }
+.opt-c .sec { margin-bottom: var(--space-2); font: var(--type-headline); color: var(--color-on-background); }
+.opt-c .today .list-item { background: var(--color-surface-container); border-radius: var(--radius-md); padding: var(--space-1) var(--space-4); min-height: 52px; margin-bottom: 6px; }
+.opt-c .today .list-item + .list-item { border-top: 0; }
+.opt-c .today .next-tag { background: var(--color-tertiary); color: var(--color-on-tertiary); }
+.opt-c .home .content { gap: var(--space-4); }
+.opt-c .feedpanel { border-radius: var(--radius-xl) var(--radius-xl) 0 0; background: var(--color-surface-container-high); }
+.opt-c .stepper .val { font: var(--type-display); }
+.opt-c .btn.feed { min-height: 68px; }
+.opt-c .bottom-nav { background: var(--color-surface-container-high); }
+
+/* Fixes for the comparison page */
+.list-item .text > * { display: block; }
+.v-specimen.app { flex-direction: row; min-height: 0; gap: var(--space-6); }
+.opt-b .stats small { margin-left: var(--space-1); font: var(--type-caption); letter-spacing: var(--type-caption-tracking); color: var(--color-on-surface-variant); }
