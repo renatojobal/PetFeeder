@@ -1,0 +1,284 @@
+/* PetFeeder UI styles. Tokens come from docs/design/tokens.json ("Warm Bowl", dark only); the rules are the subset of
+   docs/design/src/components.css and app.css that the page uses, with the same class names, plus the page frame
+   (phone-width column, fixed overlays) that the design viewer provided there. */
+
+:root {
+  color-scheme: dark;
+  --font-display: 'SF Pro Rounded', ui-rounded, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --type-display: 700 34px/40px var(--font-display);
+  --type-headline: 700 24px/30px var(--font-display);
+  --type-title: 700 18px/24px var(--font-display);
+  --type-title-sm: 600 16px/22px var(--font-body);
+  --type-body: 400 16px/24px var(--font-body);
+  --type-body-sm: 400 14px/20px var(--font-body);
+  --type-label: 600 14px/20px var(--font-body);
+  --type-caption: 500 12px/16px var(--font-body);
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px;
+  --radius-sm: 8px; --radius-md: 14px; --radius-lg: 20px; --radius-xl: 28px; --radius-full: 9999px;
+  --size-control: 52px; --size-touch: 48px;
+  --color-background: #17120e; --color-on-background: #f2e9df;
+  --color-surface: #201a15; --color-on-surface: #f2e9df; --color-on-surface-variant: #cdbfb1;
+  --color-surface-container: #29221c; --color-surface-container-high: #342b24;
+  --color-outline: #a59687; --color-outline-variant: #4b4037;
+  --color-primary: #f4b27a; --color-on-primary: #3f2209;
+  --color-primary-container: #6a3d14; --color-on-primary-container: #fde6d0;
+  --color-error: #f4a29b; --color-on-error: #4d0f0a;
+  --color-error-container: #7a1810; --color-on-error-container: #fde3e1;
+  --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0;
+  --color-success-container: #1d5631; --color-on-success-container: #dcf3e2;
+  --color-info-container: #1b3f73; --color-on-info-container: #dde9fb;
+  --color-inverse-surface: #f2e9df; --color-on-inverse-surface: #201a15; --color-inverse-primary: #96500f;
+  --color-focus-ring: #f9cfa8; --color-scrim: #000000;
+  --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6);
+  /* on-surface at 12% and 38%: plain values for browsers without color-mix(), so "disabled" never looks enabled */
+  --disabled-bg: rgba(242,233,223,.12); --disabled-fg: rgba(242,233,223,.38);
+}
+
+/* Page frame: one phone-width column, centred on wide screens */
+html { background: var(--color-background); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-background); }
+body.noscroll { overflow: hidden; }
+#app { position: relative; max-width: 480px; margin: 0 auto; min-height: 100vh; min-height: 100dvh; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.noscript { margin: var(--space-6); font: var(--type-body); color: var(--color-on-background); text-align: center; }
+[tabindex="-1"]:focus { outline: 0; }
+
+.app { font: var(--type-body); background: var(--color-background); color: var(--color-on-background); display: flex; flex-direction: column; }
+.app :focus-visible, .layer :focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+/* A heading that only receives the focus after a screen change (app.js route()) is not a control: no ring */
+.app [tabindex="-1"]:focus-visible { outline: 0; }
+.app, .app *, .app *::before, .app *::after, .layer *, .layer *::before, .layer *::after { box-sizing: border-box; }
+/* The sheet, the dialogs and the snackbar live outside .app so they can cover it */
+.layer { font: var(--type-body); color: var(--color-on-surface); }
+.num { font-variant-numeric: tabular-nums; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.muted { color: var(--color-on-surface-variant); }
+.stack { display: flex; flex-direction: column; gap: var(--space-3); }
+.content { padding: var(--space-4); flex: 1; }
+.flat { margin: 0; }
+/* Placeholders for parts that come and go (banners, results) take no room while empty */
+.app > div:empty, .content > div:empty { display: none; }
+/* Icons scale with the text they sit in, as in the design file (1.25em) */
+svg.ic { flex: none; width: 1.25em; height: 1.25em; vertical-align: middle; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Buttons */
+.btn { --btn-bg: var(--color-primary); --btn-fg: var(--color-on-primary); display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: var(--size-control); min-width: var(--size-touch); padding: 0 var(--space-5); border: 0; border-radius: var(--radius-full);
+  background: var(--btn-bg); color: var(--btn-fg); font: var(--type-label); letter-spacing: .1px; cursor: pointer; text-decoration: none; position: relative; }
+.btn:hover { background: color-mix(in srgb, var(--btn-fg) 8%, var(--btn-bg)); }
+.btn:active { background: color-mix(in srgb, var(--btn-fg) 14%, var(--btn-bg)); }
+.btn.secondary { --btn-bg: var(--color-primary-container); --btn-fg: var(--color-on-primary-container); }
+.btn.outline { --btn-bg: transparent; --btn-fg: var(--color-primary); box-shadow: inset 0 0 0 1px var(--color-outline); }
+.btn.text { --btn-bg: transparent; --btn-fg: var(--color-primary); padding: 0 var(--space-3); }
+.btn.outline:hover, .btn.text:hover, .btn.danger-text:hover { background: color-mix(in srgb, var(--btn-fg) 8%, transparent); }
+.btn.danger { --btn-bg: var(--color-error); --btn-fg: var(--color-on-error); }
+.btn.danger-text { --btn-bg: transparent; --btn-fg: var(--color-error); }
+.btn[disabled] { background: var(--disabled-bg); color: var(--disabled-fg); box-shadow: none; cursor: not-allowed; }
+.btn.is-loading { color: transparent; pointer-events: none; }
+.btn.is-loading::after { content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--btn-fg); border-right-color: transparent; animation: spin .8s linear infinite; }
+.btn.block { width: 100%; }
+.icon-btn { display: inline-grid; place-items: center; width: var(--size-touch); height: var(--size-touch); padding: 0; font-size: 13.333px; border: 0; border-radius: var(--radius-full); background: transparent; color: var(--color-on-surface-variant); cursor: pointer; }
+.icon-btn:hover { background: color-mix(in srgb, var(--color-on-surface) 8%, transparent); }
+.icon-btn[disabled] { color: var(--disabled-fg); background: transparent; cursor: not-allowed; }
+
+/* Text fields */
+.field { display: grid; gap: var(--space-1); min-width: 0; }
+.field > label { font: var(--type-label); color: var(--color-on-surface); }
+.field .control { display: flex; align-items: center; gap: var(--space-2); min-height: var(--size-control); padding: 0 var(--space-3); border-radius: var(--radius-md);
+  background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.field .control:focus-within { box-shadow: inset 0 0 0 2px var(--color-primary); }
+/* The control's own border shows the focus; a second ring inside it would only be noise */
+.field .control input:focus-visible { outline: 0; }
+.field input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: inherit; font: var(--type-body); padding: var(--space-3) 0; }
+/* The time field looks like the other fields: the value on the left and no clock button. The button is still
+   there, invisible and as large as the field, so a tap anywhere opens the picker. */
+.field input[type="time"] { position: relative; min-height: 48px; -webkit-appearance: none; appearance: none; text-align: left; }
+.field input[type="time"]::-webkit-calendar-picker-indicator { position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: auto; height: auto; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+.field input[type="time"]::-webkit-date-and-time-value { text-align: left; }
+.field .help { font: var(--type-caption); color: var(--color-on-surface-variant); display: flex; gap: var(--space-1); align-items: flex-start; }
+.field .help svg { width: 14px; height: 14px; margin-top: 1px; }
+.field .help:empty { display: none; }
+.field.is-error .control { box-shadow: inset 0 0 0 2px var(--color-error); }
+.field.is-error .help { color: var(--color-error); }
+.field.is-readonly .control, .field.is-readonly .control:focus-within { box-shadow: inset 0 0 0 1px var(--color-outline-variant); }
+.field.is-readonly input { color: var(--color-on-surface-variant); }
+
+/* Selection controls: real inputs, so they keep native semantics */
+.check { display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--size-touch); cursor: pointer; }
+.check input { width: 20px; height: 20px; margin: 0; accent-color: var(--color-primary); }
+.switch { position: relative; display: inline-flex; align-items: center; min-height: var(--size-touch); cursor: pointer; }
+.switch input { -webkit-appearance: none; appearance: none; width: 52px; height: 32px; margin: 0; border-radius: var(--radius-full); background: var(--color-surface-container-high); box-shadow: inset 0 0 0 2px var(--color-outline); cursor: pointer; position: relative; }
+.switch input::after { content: ""; position: absolute; top: 8px; left: 8px; width: 16px; height: 16px; border-radius: 50%; background: var(--color-outline); transition: transform .15s; }
+.switch input:checked { background: var(--color-primary); box-shadow: none; }
+.switch input:checked::after { transform: translateX(20px); width: 24px; height: 24px; top: 4px; left: 4px; background: var(--color-on-primary); }
+.switch input:disabled { cursor: not-allowed; }
+
+/* Lists */
+.list { list-style: none; margin: 0; padding: 0; }
+.list-item { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: var(--space-2) var(--space-4); color: var(--color-on-surface); text-decoration: none; }
+.list-item + .list-item { border-top: 1px solid var(--color-outline-variant); }
+.list-item .text { flex: 1; min-width: 0; }
+.list-item .text > * { display: block; }
+.list-item .text > :first-child { font: var(--type-body); }
+.list-item .text > :nth-child(2) { font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+a.list-item:hover, button.list-item:hover { background: color-mix(in srgb, var(--color-on-surface) 6%, transparent); }
+/* Rows that act: a real button or link that looks like the row */
+button.list-item, .rowbtn { width: 100%; border: 0; background: none; font: inherit; text-align: left; cursor: pointer; }
+.rowbtn { padding: 0; color: inherit; align-self: stretch; }
+button.list-item[disabled], .rowbtn[disabled] { cursor: not-allowed; }
+.avatar { flex: none; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font: var(--type-label); background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.tag { display: inline-flex; align-items: center; padding: 2px var(--space-2); border-radius: var(--radius-sm); font: var(--type-caption); background: var(--color-surface-container-high); color: var(--color-on-surface); }
+
+/* App chrome */
+.topbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: var(--space-2); min-height: 64px; padding: 0 var(--space-2); background: var(--color-background); color: var(--color-on-surface); }
+.topbar .title { flex: 1; min-width: 0; margin: 0; padding-left: var(--space-2); font: var(--type-title); }
+/* 62px: in the design file the big title keeps the browser's heading margins, and that is the height it was approved with */
+.topbar.root { min-height: 62px; padding: 0 var(--space-4); }
+.topbar.root .title { padding: 0; font: var(--type-headline); }
+.home .topbar.root { min-height: 56px; }
+.home .topbar.root .title { font: var(--type-title-sm); }
+.bottom-nav { position: sticky; bottom: 0; z-index: 5; display: flex; background: var(--color-background); margin-top: auto; padding-bottom: env(safe-area-inset-bottom); }
+.bottom-nav a { flex: 1; display: grid; justify-items: center; gap: 2px; padding: var(--space-2) 0 var(--space-3); min-height: 64px; color: var(--color-on-surface-variant); text-decoration: none; font: var(--type-caption); }
+.bottom-nav a[aria-current="page"] { color: var(--color-on-surface); }
+.bottom-nav a[aria-current="page"] .ind { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.bottom-nav .ind { display: grid; place-items: center; width: 56px; height: 32px; border-radius: var(--radius-full); }
+
+/* Feedback: field error (T1) is above; snackbar (T3), banner (T4), screen message (T5), dialog (T6) */
+.callout { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font: var(--type-body-sm); }
+.callout > svg { width: 20px; height: 20px; margin-top: 2px; }
+.callout .body { flex: 1; min-width: 0; }
+.callout .body > strong { display: block; font: var(--type-label); }
+.callout.info { background: var(--color-info-container); color: var(--color-on-info-container); }
+.callout.warning { background: var(--color-warning-container); color: var(--color-on-warning-container); }
+.callout.error { background: var(--color-error-container); color: var(--color-on-error-container); }
+.callout.success { background: var(--color-success-container); color: var(--color-on-success-container); }
+.callout .btn.text { --btn-fg: currentColor; min-height: 36px; }
+.banner { margin: 0 var(--space-4) var(--space-3); }
+.snackbar-host { position: fixed; left: 0; right: 0; bottom: var(--space-4); z-index: 30; display: flex; justify-content: center; padding: 0 var(--space-4); pointer-events: none; }
+.snackbar { pointer-events: auto; display: flex; align-items: center; gap: var(--space-3); width: min(100%, 448px); min-height: 48px; padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); border-radius: var(--radius-sm);
+  background: var(--color-inverse-surface); color: var(--color-on-inverse-surface); box-shadow: var(--elevation-3); font: var(--type-body-sm); }
+.snackbar .msg { flex: 1; min-width: 0; padding: var(--space-1) 0; }
+.snackbar .btn.text { --btn-fg: var(--color-inverse-primary); min-height: 40px; }
+/* Boxes that cover something are placed with top/right/bottom/left, not the "inset" shorthand: browsers without it
+   (Safari before 14.1, Chrome before 87) drop the declaration and the sheet and the dialogs would open off screen. */
+.overlay { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 40; display: grid; place-items: center; padding: var(--space-6); background: rgba(0,0,0,.4); }
+.dialog { width: min(100%, 400px); max-height: 100%; overflow: auto; padding: var(--space-6); border-radius: var(--radius-xl); background: var(--color-surface-container-high); color: var(--color-on-surface); box-shadow: var(--elevation-3); display: grid; gap: var(--space-4); }
+.dialog h2, .sheet h2 { margin: 0; font: var(--type-headline); }
+.dialog p { margin: 0; color: var(--color-on-surface-variant); }
+.dialog .actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2); }
+.sheet-overlay { align-items: end; padding: 0; }
+.sheet { width: min(100%, 480px); max-height: 90%; overflow: auto; padding: var(--space-3) var(--space-4) calc(var(--space-6) + env(safe-area-inset-bottom)); border-radius: var(--radius-xl) var(--radius-xl) 0 0; background: var(--color-surface-container-high); color: var(--color-on-surface); }
+.sheet::before { content: ""; display: block; width: 32px; height: 4px; margin: 0 auto var(--space-4); border-radius: 2px; background: var(--color-outline); }
+
+/* Loading and whole-area states */
+.spinner { width: 32px; height: 32px; border-radius: 50%; border: 3px solid var(--color-primary); border-right-color: transparent; animation: spin .8s linear infinite; }
+.empty, .screen-error { flex: 1; display: grid; place-content: center; justify-items: center; gap: var(--space-3); padding: var(--space-8) var(--space-6); text-align: center; }
+.empty h2, .screen-error h2 { margin: 0; font: var(--type-title); color: var(--color-on-surface); }
+.empty p, .screen-error p { margin: 0; max-width: 36ch; color: var(--color-on-surface-variant); }
+.empty.inset { padding: var(--space-6) 0; }
+/* Inside a padded page an empty state still spans the screen, so its text wraps as designed */
+.page > .empty { margin: 0 calc(var(--space-4) * -1) calc(var(--space-4) * -1); }
+.art { width: 160px; height: 120px; }
+
+/* Shared feature pieces */
+.sec { margin: 0 0 var(--space-1); font: var(--type-label); letter-spacing: .1px; color: var(--color-on-surface-variant); }
+.page { display: flex; flex-direction: column; gap: var(--space-4); padding-top: 0; }
+.group { background: var(--color-surface-container); border-radius: var(--radius-lg); padding: var(--space-1) var(--space-4); }
+.group.pad { padding: var(--space-4); }
+.group .list-item { padding-left: 0; padding-right: 0; min-height: 64px; }
+.group .list-item > svg { color: var(--color-on-surface-variant); }
+.is-dim { opacity: .45; }
+.danger-row, .danger-row .text > :first-child { color: var(--color-error); }
+.footnote { margin: 0; text-align: center; font: var(--type-caption); color: var(--color-on-surface-variant); }
+
+/* Home */
+.conn { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--type-caption); color: var(--color-on-surface-variant); }
+.conn svg { width: 14px; height: 14px; }
+.conn.off { color: var(--color-error); }
+.home .content { display: flex; flex-direction: column; gap: var(--space-5); padding-top: 0; }
+.hero h1 { margin: var(--space-1) 0 var(--space-3); font: var(--type-display); letter-spacing: -.3px; overflow-wrap: anywhere; }
+.hero h1 em { font-style: normal; color: var(--color-primary); }
+.eyebrow, .sub { margin: 0; color: var(--color-on-surface-variant); }
+.eyebrow { font: var(--type-label); letter-spacing: .1px; }
+.kibbles { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--space-3); }
+.kibbles span { width: 26px; height: 14px; border-radius: var(--radius-full); background: var(--color-primary); }
+.kibbles span.off { background: var(--color-surface-container-high); }
+.today { background: var(--color-surface-container); border-radius: var(--radius-lg); padding: var(--space-3) var(--space-4) var(--space-1); }
+.today .list-item { padding-left: 0; padding-right: 0; }
+.today .sub + .btn { margin-bottom: var(--space-1); }
+.time { width: 80px; flex: none; font: var(--type-title-sm); }
+.today .next .time { color: var(--color-on-surface-variant); }
+.next-tag { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.today .list-item > svg { color: var(--color-on-surface-variant); }
+.today .missed > svg, .log-day .missed .row-icon { color: var(--color-error); }
+.feedpanel { display: grid; gap: var(--space-3); margin: 0 var(--space-3) var(--space-3); padding: var(--space-4); border-radius: var(--radius-xl); background: var(--color-surface-container-high); }
+/* The feed panel stays reachable however long today's list gets */
+.home .feedpanel { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 4; box-shadow: var(--elevation-2); }
+/* Direct Home (on the feeder's own network) has no tabs under the panel */
+.direct .feedpanel { bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); margin-bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); }
+/* ... except on a short screen, where a pinned panel would leave one row of Today in view: there it is the last
+   thing on the page, right after the list */
+@media (max-height: 600px) { .home .feedpanel { position: static; box-shadow: none; } }
+.portion { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.plabel { font: var(--type-title-sm); }
+.stepper { display: flex; align-items: center; gap: var(--space-2); }
+.stepper .icon-btn { box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.stepper .icon-btn[disabled] { box-shadow: inset 0 0 0 1px var(--color-outline-variant); color: var(--color-outline-variant); cursor: not-allowed; }
+.stepper .val { min-width: 44px; text-align: center; font: var(--type-headline); }
+.btn.feed { min-height: 64px; font: var(--type-title); letter-spacing: 0; }
+.feedstatus { display: grid; gap: 2px; }
+.feedstatus strong { font: var(--type-title-sm); }
+.bar { height: 8px; border-radius: var(--radius-full); background: var(--color-outline-variant); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--color-primary); transition: width .4s linear; }
+.feedstatus + .bar { margin-top: var(--space-3); }
+.feedpanel .feedstatus + .bar { margin-top: 0; }
+
+/* Log */
+.log-day { padding-top: var(--space-2); }
+.row-icon { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--color-surface-container-high); color: var(--color-on-surface-variant); }
+.row-icon svg { width: 20px; height: 20px; }
+.day-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); margin: 0 0 var(--space-2); }
+.day-head strong { font: var(--type-title); }
+.day-head span { font: var(--type-body-sm); color: var(--color-on-surface-variant); text-align: right; }
+
+/* Setup wizard, PIN and the pinned action area of sub-screens */
+.wizard .content { display: flex; flex-direction: column; gap: var(--space-5); padding-top: var(--space-4); }
+.wizard h1 { margin: 0; font: var(--type-headline); overflow-wrap: anywhere; }
+.lead { margin: var(--space-1) 0 0; color: var(--color-on-surface-variant); }
+.foot { padding: var(--space-4); padding-bottom: calc(var(--space-4) + env(safe-area-inset-bottom)); display: grid; gap: var(--space-2); }
+.steps { display: flex; gap: 6px; padding: var(--space-4) var(--space-4) 0; }
+.steps span { flex: 1; height: 4px; border-radius: var(--radius-full); background: var(--color-outline-variant); }
+.steps span.on { background: var(--color-primary); }
+.center { align-items: center; text-align: center; justify-content: center; }
+.wait { padding: var(--space-8) 0; }
+.wait p { margin: 0; }
+.wide { align-self: stretch; }
+.pin { position: relative; display: flex; gap: var(--space-3); justify-content: center; }
+.pin span { width: 56px; height: 64px; border-radius: var(--radius-md); display: grid; place-items: center; background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-outline); }
+.pin span.on::after { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--color-on-surface); }
+.pin span.cur { box-shadow: inset 0 0 0 2px var(--color-primary); }
+.pin:focus-within span.cur { box-shadow: inset 0 0 0 2px var(--color-primary), 0 0 0 3px rgba(244,178,122,.3); }
+.pin.is-error span { box-shadow: inset 0 0 0 2px var(--color-error); }
+/* One real input lies invisibly over the four cells: tapping them opens the number keys */
+.pin input { position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; opacity: 0; font-size: 16px; }
+.pin-msg { margin: 0; display: flex; justify-content: center; align-items: center; gap: var(--space-1); font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.pin-msg.err { color: var(--color-error); }
+.pin-msg svg { width: 16px; height: 16px; }
+.addr { display: grid; gap: var(--space-1); margin-top: var(--space-3); text-align: center; }
+.addr strong { font: var(--type-headline); color: var(--color-primary); overflow-wrap: anywhere; }
+.howto { margin: 0; padding-left: var(--space-5); display: grid; gap: var(--space-2); text-align: left; }
+
+/* Settings */
+.sizeval { font: var(--type-display); letter-spacing: -.3px; }
+.slider { display: grid; gap: var(--space-1); }
+.slider input[type="range"] { width: 100%; height: var(--size-touch); margin: 0; accent-color: var(--color-primary); }
+.slider .ends { display: flex; justify-content: space-between; gap: var(--space-2); font: var(--type-caption); color: var(--color-on-surface-variant); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .app *, .app *::before, .app *::after, .layer *, .layer *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition: none !important; }
+  /* A spinner that does not turn reads as broken, so it becomes a steady ring */
+  .spinner { border-right-color: var(--color-primary); opacity: .6; }
+}
