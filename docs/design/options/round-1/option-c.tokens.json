@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "name": "Dinner Bell",
+  "rationale": "Playful and bold: big serif numerals and a loud lime accent make feeding time an event.",
+  "themes": [
+   "dark"
+  ]
+ },
+ "primitives": {
+  "color": {
+   "red": {
+    "100": "#fde3e1",
+    "300": "#f4a29b",
+    "800": "#7a1810",
+    "900": "#4d0f0a"
+   },
+   "amber": {
+    "100": "#fdf0d0",
+    "300": "#f2c46b",
+    "800": "#6b4a07",
+    "900": "#3d2a04"
+   },
+   "green": {
+    "100": "#dcf3e2",
+    "300": "#86d19c",
+    "800": "#1d5631",
+    "900": "#10331c"
+   },
+   "blue": {
+    "100": "#dde9fb",
+    "300": "#93b8ef",
+    "800": "#1b3f73",
+    "900": "#0f2645"
+   },
+   "neutral": {
+    "100": "#ece9f8",
+    "300": "#c4bee0",
+    "400": "#9d96bd",
+    "700": "#3f3860",
+    "800": "#2a2542",
+    "850": "#201c33",
+    "900": "#181527",
+    "950": "#110f1a"
+   },
+   "lime": {
+    "100": "#f3fbc8",
+    "200": "#e6f78f",
+    "300": "#d7f25a",
+    "600": "#5d7010",
+    "800": "#48560c",
+    "900": "#2a3305"
+   },
+   "coral": {
+    "300": "#ff9d82",
+    "900": "#4a1408"
+   }
+  }
+ },
+ "color": {
+  "dark": {
+   "background": "{neutral.950}",
+   "on-background": "{neutral.100}",
+   "surface": "{neutral.900}",
+   "on-surface": "{neutral.100}",
+   "on-surface-variant": "{neutral.300}",
+   "surface-container": "{neutral.850}",
+   "surface-container-high": "{neutral.800}",
+   "outline": "{neutral.400}",
+   "outline-variant": "{neutral.700}",
+   "primary": "{lime.300}",
+   "on-primary": "{lime.900}",
+   "primary-container": "{lime.800}",
+   "on-primary-container": "{lime.100}",
+   "error": "{red.300}",
+   "on-error": "{red.900}",
+   "error-container": "{red.800}",
+   "on-error-container": "{red.100}",
+   "warning-container": "{amber.800}",
+   "on-warning-container": "{amber.100}",
+   "success-container": "{green.800}",
+   "on-success-container": "{green.100}",
+   "info-container": "{blue.800}",
+   "on-info-container": "{blue.100}",
+   "inverse-surface": "{neutral.100}",
+   "on-inverse-surface": "{neutral.900}",
+   "inverse-primary": "{lime.600}",
+   "focus-ring": "{lime.200}",
+   "scrim": "#000000",
+   "tertiary": "{coral.300}",
+   "on-tertiary": "{coral.900}"
+  }
+ },
+ "contrast": [
+  {
+   "fg": "on-surface-variant",
+   "bg": [
+    "surface-container",
+    "surface-container-high"
+   ],
+   "use": "text"
+  },
+  {
+   "fg": "primary",
+   "bg": [
+    "background",
+    "surface-container"
+   ],
+   "use": "text"
+  },
+  {
+   "fg": "tertiary",
+   "bg": [
+    "background",
+    "surface-container"
+   ],
+   "use": "text"
+  }
+ ],
+ "font": {
+  "display": {
+   "family": "ui-serif",
+   "fallback": "'New York', 'Iowan Old Style', Georgia, 'Noto Serif', serif"
+  },
+  "body": {
+   "family": "system-ui",
+   "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  }
+ },
+ "type": {
+  "display": {
+   "font": "display",
+   "size": 44,
+   "line": 46,
+   "weight": 700,
+   "tracking": -0.5
+  },
+  "headline": {
+   "font": "display",
+   "size": 26,
+   "line": 30,
+   "weight": 700,
+   "tracking": 0
+  },
+  "title": {
+   "font": "body",
+   "size": 20,
+   "line": 26,
+   "weight": 700,
+   "tracking": 0
+  },
+  "title-sm": {
+   "font": "body",
+   "size": 16,
+   "line": 22,
+   "weight": 700,
+   "tracking": 0
+  },
+  "body": {
+   "font": "body",
+   "size": 17,
+   "line": 26,
+   "weight": 400,
+   "tracking": 0
+  },
+  "body-sm": {
+   "font": "body",
+   "size": 15,
+   "line": 22,
+   "weight": 400,
+   "tracking": 0
+  },
+  "label": {
+   "font": "body",
+   "size": 15,
+   "line": 20,
+   "weight": 700,
+   "tracking": 0
+  },
+  "caption": {
+   "font": "body",
+   "size": 13,
+   "line": 18,
+   "weight": 600,
+   "tracking": 0
+  }
+ },
+ "space": {
+  "1": 4,
+  "2": 8,
+  "3": 12,
+  "4": 16,
+  "5": 20,
+  "6": 24,
+  "8": 32,
+  "10": 40,
+  "12": 48
+ },
+ "radius": {
+  "sm": 8,
+  "md": 14,
+  "lg": 22,
+  "xl": 32,
+  "full": 9999
+ },
+ "size": {
+  "control": 56,
+  "touch": 48
+ },
+ "elevation": {
+  "dark": {
+   "1": "0 1px 2px rgba(0,0,0,.5)",
+   "2": "0 4px 12px rgba(0,0,0,.55)",
+   "3": "0 10px 30px rgba(0,0,0,.6)"
+  }
+ },
+ "icons": {
+  "set": "lucide",
+  "version": "0.460.0",
+  "stroke": 2.25
+ }
+}

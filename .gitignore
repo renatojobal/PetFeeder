@@ -8,5 +8,9 @@
 __pycache__/
 *.pyc
 
-# Local secrets (WiFi / Telegram) -- keep config.json.default committed
+# Local secrets of the old firmware (read once by the legacy import)
 micropython/config.json
+
+# Build and test output
+build/
+tests/e2e/ui/out/

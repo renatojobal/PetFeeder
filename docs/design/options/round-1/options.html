@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PetFeeder Directions</title>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<style>/*__generated__*/
+.opt-a { --font-display: 'ui-rounded', 'SF Pro Rounded', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; --font-body: 'system-ui', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; --type-display: 700 34px/40px var(--font-display); --type-display-tracking: -0.3px; --type-headline: 700 24px/30px var(--font-display); --type-headline-tracking: 0px; --type-title: 700 18px/24px var(--font-display); --type-title-tracking: 0px; --type-title-sm: 600 16px/22px var(--font-body); --type-title-sm-tracking: 0px; --type-body: 400 16px/24px var(--font-body); --type-body-tracking: 0px; --type-body-sm: 400 14px/20px var(--font-body); --type-body-sm-tracking: 0px; --type-label: 600 14px/20px var(--font-body); --type-label-tracking: 0.1px; --type-caption: 500 12px/16px var(--font-body); --type-caption-tracking: 0.2px; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --radius-sm: 8px; --radius-md: 14px; --radius-lg: 20px; --radius-xl: 28px; --radius-full: 9999px; --size-control: 52px; --size-touch: 48px; --icon-stroke: 2; --color-background: #17120e; --color-on-background: #f2e9df; --color-surface: #201a15; --color-on-surface: #f2e9df; --color-on-surface-variant: #cdbfb1; --color-surface-container: #29221c; --color-surface-container-high: #342b24; --color-outline: #a59687; --color-outline-variant: #4b4037; --color-primary: #f4b27a; --color-on-primary: #3f2209; --color-primary-container: #6a3d14; --color-on-primary-container: #fde6d0; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #f2e9df; --color-on-inverse-surface: #201a15; --color-inverse-primary: #96500f; --color-focus-ring: #f9cfa8; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-a { --color-background: #17120e; --color-on-background: #f2e9df; --color-surface: #201a15; --color-on-surface: #f2e9df; --color-on-surface-variant: #cdbfb1; --color-surface-container: #29221c; --color-surface-container-high: #342b24; --color-outline: #a59687; --color-outline-variant: #4b4037; --color-primary: #f4b27a; --color-on-primary: #3f2209; --color-primary-container: #6a3d14; --color-on-primary-container: #fde6d0; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #f2e9df; --color-on-inverse-surface: #201a15; --color-inverse-primary: #96500f; --color-focus-ring: #f9cfa8; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); } }
+:root[data-theme="dark"] .opt-a { --color-background: #17120e; --color-on-background: #f2e9df; --color-surface: #201a15; --color-on-surface: #f2e9df; --color-on-surface-variant: #cdbfb1; --color-surface-container: #29221c; --color-surface-container-high: #342b24; --color-outline: #a59687; --color-outline-variant: #4b4037; --color-primary: #f4b27a; --color-on-primary: #3f2209; --color-primary-container: #6a3d14; --color-on-primary-container: #fde6d0; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #f2e9df; --color-on-inverse-surface: #201a15; --color-inverse-primary: #96500f; --color-focus-ring: #f9cfa8; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-a [data-theme-panel="dark"]:not(#_) { color-scheme: dark; --color-background: #17120e; --color-on-background: #f2e9df; --color-surface: #201a15; --color-on-surface: #f2e9df; --color-on-surface-variant: #cdbfb1; --color-surface-container: #29221c; --color-surface-container-high: #342b24; --color-outline: #a59687; --color-outline-variant: #4b4037; --color-primary: #f4b27a; --color-on-primary: #3f2209; --color-primary-container: #6a3d14; --color-on-primary-container: #fde6d0; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #f2e9df; --color-on-inverse-surface: #201a15; --color-inverse-primary: #96500f; --color-focus-ring: #f9cfa8; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-a [data-theme-panel="light"]:not(#_) { color-scheme: light; --color-background: #17120e; --color-on-background: #f2e9df; --color-surface: #201a15; --color-on-surface: #f2e9df; --color-on-surface-variant: #cdbfb1; --color-surface-container: #29221c; --color-surface-container-high: #342b24; --color-outline: #a59687; --color-outline-variant: #4b4037; --color-primary: #f4b27a; --color-on-primary: #3f2209; --color-primary-container: #6a3d14; --color-on-primary-container: #fde6d0; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #f2e9df; --color-on-inverse-surface: #201a15; --color-inverse-primary: #96500f; --color-focus-ring: #f9cfa8; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-a .t-display { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-a .t-headline { font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.opt-a .t-title { font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.opt-a .t-title-sm { font: var(--type-title-sm); letter-spacing: var(--type-title-sm-tracking); }
+.opt-a .t-body { font: var(--type-body); letter-spacing: var(--type-body-tracking); }
+.opt-a .t-body-sm { font: var(--type-body-sm); letter-spacing: var(--type-body-sm-tracking); }
+.opt-a .t-label { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.opt-a .t-caption { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); }
+/*__end_generated__*/</style>
+<script type="application/json" id="opt-a">{"meta": {"name": "Warm Bowl", "rationale": "Warm and friendly: feels like a household product that knows your cat.", "themes": ["dark"]}, "themes": ["dark"], "scope": ".opt-a", "primitives": {"red": {"100": "#fde3e1", "300": "#f4a29b", "800": "#7a1810", "900": "#4d0f0a"}, "amber": {"100": "#fdf0d0", "300": "#f2c46b", "800": "#6b4a07", "900": "#3d2a04"}, "green": {"100": "#dcf3e2", "300": "#86d19c", "800": "#1d5631", "900": "#10331c"}, "blue": {"100": "#dde9fb", "300": "#93b8ef", "800": "#1b3f73", "900": "#0f2645"}, "neutral": {"100": "#f2e9df", "300": "#cdbfb1", "400": "#a59687", "700": "#4b4037", "800": "#342b24", "850": "#29221c", "900": "#201a15", "950": "#17120e"}, "apricot": {"100": "#fde6d0", "200": "#f9cfa8", "300": "#f4b27a", "600": "#96500f", "800": "#6a3d14", "900": "#3f2209"}}, "roles": {"dark": {"background": "{neutral.950}", "on-background": "{neutral.100}", "surface": "{neutral.900}", "on-surface": "{neutral.100}", "on-surface-variant": "{neutral.300}", "surface-container": "{neutral.850}", "surface-container-high": "{neutral.800}", "outline": "{neutral.400}", "outline-variant": "{neutral.700}", "primary": "{apricot.300}", "on-primary": "{apricot.900}", "primary-container": "{apricot.800}", "on-primary-container": "{apricot.100}", "error": "{red.300}", "on-error": "{red.900}", "error-container": "{red.800}", "on-error-container": "{red.100}", "warning-container": "{amber.800}", "on-warning-container": "{amber.100}", "success-container": "{green.800}", "on-success-container": "{green.100}", "info-container": "{blue.800}", "on-info-container": "{blue.100}", "inverse-surface": "{neutral.100}", "on-inverse-surface": "{neutral.900}", "inverse-primary": "{apricot.600}", "focus-ring": "{apricot.200}", "scrim": "#000000"}}, "resolved": {"dark": {"background": "#17120e", "on-background": "#f2e9df", "surface": "#201a15", "on-surface": "#f2e9df", "on-surface-variant": "#cdbfb1", "surface-container": "#29221c", "surface-container-high": "#342b24", "outline": "#a59687", "outline-variant": "#4b4037", "primary": "#f4b27a", "on-primary": "#3f2209", "primary-container": "#6a3d14", "on-primary-container": "#fde6d0", "error": "#f4a29b", "on-error": "#4d0f0a", "error-container": "#7a1810", "on-error-container": "#fde3e1", "warning-container": "#6b4a07", "on-warning-container": "#fdf0d0", "success-container": "#1d5631", "on-success-container": "#dcf3e2", "info-container": "#1b3f73", "on-info-container": "#dde9fb", "inverse-surface": "#f2e9df", "on-inverse-surface": "#201a15", "inverse-primary": "#96500f", "focus-ring": "#f9cfa8", "scrim": "#000000"}}, "font": {"display": {"family": "ui-rounded", "fallback": "'SF Pro Rounded', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"}, "body": {"family": "system-ui", "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"}}, "type": {"display": {"font": "display", "size": 34, "line": 40, "weight": 700, "tracking": -0.3}, "headline": {"font": "display", "size": 24, "line": 30, "weight": 700, "tracking": 0}, "title": {"font": "display", "size": 18, "line": 24, "weight": 700, "tracking": 0}, "title-sm": {"font": "body", "size": 16, "line": 22, "weight": 600, "tracking": 0}, "body": {"font": "body", "size": 16, "line": 24, "weight": 400, "tracking": 0}, "body-sm": {"font": "body", "size": 14, "line": 20, "weight": 400, "tracking": 0}, "label": {"font": "body", "size": 14, "line": 20, "weight": 600, "tracking": 0.1}, "caption": {"font": "body", "size": 12, "line": 16, "weight": 500, "tracking": 0.2}}, "space": {"1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48}, "radius": {"sm": 8, "md": 14, "lg": 20, "xl": 28, "full": 9999}, "size": {"control": 52, "touch": 48}, "elevation": {"dark": {"1": "0 1px 2px rgba(0,0,0,.5)", "2": "0 4px 12px rgba(0,0,0,.55)", "3": "0 10px 30px rgba(0,0,0,.6)"}}, "icons": {"set": "lucide", "version": "0.460.0", "stroke": 2}, "contrast": [{"theme": "dark", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#f2e9df", "bgHex": "#17120e", "ratio": 15.49, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#f2e9df", "bgHex": "#201a15", "ratio": 14.34, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#f2e9df", "bgHex": "#29221c", "ratio": 13.06, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#f2e9df", "bgHex": "#342b24", "ratio": 11.53, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#cdbfb1", "bgHex": "#17120e", "ratio": 10.35, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#cdbfb1", "bgHex": "#201a15", "ratio": 9.58, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#cdbfb1", "bgHex": "#29221c", "ratio": 8.72, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#cdbfb1", "bgHex": "#342b24", "ratio": 7.7, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#f4b27a", "bgHex": "#17120e", "ratio": 10.18, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#f4b27a", "bgHex": "#201a15", "ratio": 9.42, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#f4b27a", "bgHex": "#29221c", "ratio": 8.58, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "background", "use": "text", "fgHex": "#f4a29b", "bgHex": "#17120e", "ratio": 9.29, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#f4a29b", "bgHex": "#201a15", "ratio": 8.6, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#f4a29b", "bgHex": "#29221c", "ratio": 7.83, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#a59687", "bgHex": "#17120e", "ratio": 6.48, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#a59687", "bgHex": "#201a15", "ratio": 5.99, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#a59687", "bgHex": "#29221c", "ratio": 5.46, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#a59687", "bgHex": "#342b24", "ratio": 4.82, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#f9cfa8", "bgHex": "#17120e", "ratio": 12.86, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#f9cfa8", "bgHex": "#201a15", "ratio": 11.9, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#f9cfa8", "bgHex": "#29221c", "ratio": 10.84, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#f9cfa8", "bgHex": "#342b24", "ratio": 9.57, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#96500f", "bgHex": "#f2e9df", "ratio": 5.07, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#f2e9df", "bgHex": "#17120e", "ratio": 15.49, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#3f2209", "bgHex": "#f4b27a", "ratio": 7.96, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#fde6d0", "bgHex": "#6a3d14", "ratio": 7.6, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#f4a29b", "ratio": 7.55, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#fde3e1", "bgHex": "#7a1810", "ratio": 8.78, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#fdf0d0", "bgHex": "#6b4a07", "ratio": 7.11, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#dcf3e2", "bgHex": "#1d5631", "ratio": 7.4, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#dde9fb", "bgHex": "#1b3f73", "ratio": 8.54, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#201a15", "bgHex": "#f2e9df", "ratio": 14.34, "required": 4.5, "pass": true}]}</script>
+
+<style>/*__generated__*/
+.opt-b { --font-display: 'ui-monospace', 'SF Mono', Menlo, Consolas, 'Roboto Mono', monospace; --font-body: 'system-ui', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; --type-display: 500 40px/44px var(--font-display); --type-display-tracking: -1px; --type-headline: 500 22px/28px var(--font-body); --type-headline-tracking: 0px; --type-title: 600 16px/24px var(--font-body); --type-title-tracking: 0.6px; --type-title-sm: 600 15px/22px var(--font-body); --type-title-sm-tracking: 0px; --type-body: 400 15px/22px var(--font-body); --type-body-tracking: 0px; --type-body-sm: 400 13px/18px var(--font-body); --type-body-sm-tracking: 0px; --type-label: 600 12px/16px var(--font-body); --type-label-tracking: 0.9px; --type-caption: 500 12px/16px var(--font-body); --type-caption-tracking: 0.6px; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --radius-sm: 2px; --radius-md: 4px; --radius-lg: 6px; --radius-xl: 8px; --radius-full: 9999px; --size-control: 48px; --size-touch: 48px; --icon-stroke: 1.5; --color-background: #0f1113; --color-on-background: #e6eaee; --color-surface: #15181b; --color-on-surface: #e6eaee; --color-on-surface-variant: #b6c0ca; --color-surface-container: #1b1f23; --color-surface-container-high: #23282d; --color-outline: #8d98a3; --color-outline-variant: #363d44; --color-primary: #8fd3b6; --color-on-primary: #0e2d22; --color-primary-container: #1c4a39; --color-on-primary-container: #dcf3e8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #e6eaee; --color-on-inverse-surface: #15181b; --color-inverse-primary: #1a6e50; --color-focus-ring: #b7e4d0; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-b { --color-background: #0f1113; --color-on-background: #e6eaee; --color-surface: #15181b; --color-on-surface: #e6eaee; --color-on-surface-variant: #b6c0ca; --color-surface-container: #1b1f23; --color-surface-container-high: #23282d; --color-outline: #8d98a3; --color-outline-variant: #363d44; --color-primary: #8fd3b6; --color-on-primary: #0e2d22; --color-primary-container: #1c4a39; --color-on-primary-container: #dcf3e8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #e6eaee; --color-on-inverse-surface: #15181b; --color-inverse-primary: #1a6e50; --color-focus-ring: #b7e4d0; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); } }
+:root[data-theme="dark"] .opt-b { --color-background: #0f1113; --color-on-background: #e6eaee; --color-surface: #15181b; --color-on-surface: #e6eaee; --color-on-surface-variant: #b6c0ca; --color-surface-container: #1b1f23; --color-surface-container-high: #23282d; --color-outline: #8d98a3; --color-outline-variant: #363d44; --color-primary: #8fd3b6; --color-on-primary: #0e2d22; --color-primary-container: #1c4a39; --color-on-primary-container: #dcf3e8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #e6eaee; --color-on-inverse-surface: #15181b; --color-inverse-primary: #1a6e50; --color-focus-ring: #b7e4d0; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-b [data-theme-panel="dark"]:not(#_) { color-scheme: dark; --color-background: #0f1113; --color-on-background: #e6eaee; --color-surface: #15181b; --color-on-surface: #e6eaee; --color-on-surface-variant: #b6c0ca; --color-surface-container: #1b1f23; --color-surface-container-high: #23282d; --color-outline: #8d98a3; --color-outline-variant: #363d44; --color-primary: #8fd3b6; --color-on-primary: #0e2d22; --color-primary-container: #1c4a39; --color-on-primary-container: #dcf3e8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #e6eaee; --color-on-inverse-surface: #15181b; --color-inverse-primary: #1a6e50; --color-focus-ring: #b7e4d0; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-b [data-theme-panel="light"]:not(#_) { color-scheme: light; --color-background: #0f1113; --color-on-background: #e6eaee; --color-surface: #15181b; --color-on-surface: #e6eaee; --color-on-surface-variant: #b6c0ca; --color-surface-container: #1b1f23; --color-surface-container-high: #23282d; --color-outline: #8d98a3; --color-outline-variant: #363d44; --color-primary: #8fd3b6; --color-on-primary: #0e2d22; --color-primary-container: #1c4a39; --color-on-primary-container: #dcf3e8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #e6eaee; --color-on-inverse-surface: #15181b; --color-inverse-primary: #1a6e50; --color-focus-ring: #b7e4d0; --color-scrim: #000000; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-b .t-display { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-b .t-headline { font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.opt-b .t-title { font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.opt-b .t-title-sm { font: var(--type-title-sm); letter-spacing: var(--type-title-sm-tracking); }
+.opt-b .t-body { font: var(--type-body); letter-spacing: var(--type-body-tracking); }
+.opt-b .t-body-sm { font: var(--type-body-sm); letter-spacing: var(--type-body-sm-tracking); }
+.opt-b .t-label { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.opt-b .t-caption { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); }
+/*__end_generated__*/</style>
+<script type="application/json" id="opt-b">{"meta": {"name": "Quiet Appliance", "rationale": "Calm and minimal: reads like the display of a well-made appliance, numbers first.", "themes": ["dark"]}, "themes": ["dark"], "scope": ".opt-b", "primitives": {"red": {"100": "#fde3e1", "300": "#f4a29b", "800": "#7a1810", "900": "#4d0f0a"}, "amber": {"100": "#fdf0d0", "300": "#f2c46b", "800": "#6b4a07", "900": "#3d2a04"}, "green": {"100": "#dcf3e2", "300": "#86d19c", "800": "#1d5631", "900": "#10331c"}, "blue": {"100": "#dde9fb", "300": "#93b8ef", "800": "#1b3f73", "900": "#0f2645"}, "neutral": {"100": "#e6eaee", "300": "#b6c0ca", "400": "#8d98a3", "700": "#363d44", "800": "#23282d", "850": "#1b1f23", "900": "#15181b", "950": "#0f1113"}, "mint": {"100": "#dcf3e8", "200": "#b7e4d0", "300": "#8fd3b6", "600": "#1a6e50", "800": "#1c4a39", "900": "#0e2d22"}}, "roles": {"dark": {"background": "{neutral.950}", "on-background": "{neutral.100}", "surface": "{neutral.900}", "on-surface": "{neutral.100}", "on-surface-variant": "{neutral.300}", "surface-container": "{neutral.850}", "surface-container-high": "{neutral.800}", "outline": "{neutral.400}", "outline-variant": "{neutral.700}", "primary": "{mint.300}", "on-primary": "{mint.900}", "primary-container": "{mint.800}", "on-primary-container": "{mint.100}", "error": "{red.300}", "on-error": "{red.900}", "error-container": "{red.800}", "on-error-container": "{red.100}", "warning-container": "{amber.800}", "on-warning-container": "{amber.100}", "success-container": "{green.800}", "on-success-container": "{green.100}", "info-container": "{blue.800}", "on-info-container": "{blue.100}", "inverse-surface": "{neutral.100}", "on-inverse-surface": "{neutral.900}", "inverse-primary": "{mint.600}", "focus-ring": "{mint.200}", "scrim": "#000000"}}, "resolved": {"dark": {"background": "#0f1113", "on-background": "#e6eaee", "surface": "#15181b", "on-surface": "#e6eaee", "on-surface-variant": "#b6c0ca", "surface-container": "#1b1f23", "surface-container-high": "#23282d", "outline": "#8d98a3", "outline-variant": "#363d44", "primary": "#8fd3b6", "on-primary": "#0e2d22", "primary-container": "#1c4a39", "on-primary-container": "#dcf3e8", "error": "#f4a29b", "on-error": "#4d0f0a", "error-container": "#7a1810", "on-error-container": "#fde3e1", "warning-container": "#6b4a07", "on-warning-container": "#fdf0d0", "success-container": "#1d5631", "on-success-container": "#dcf3e2", "info-container": "#1b3f73", "on-info-container": "#dde9fb", "inverse-surface": "#e6eaee", "on-inverse-surface": "#15181b", "inverse-primary": "#1a6e50", "focus-ring": "#b7e4d0", "scrim": "#000000"}}, "font": {"display": {"family": "ui-monospace", "fallback": "'SF Mono', Menlo, Consolas, 'Roboto Mono', monospace"}, "body": {"family": "system-ui", "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"}}, "type": {"display": {"font": "display", "size": 40, "line": 44, "weight": 500, "tracking": -1}, "headline": {"font": "body", "size": 22, "line": 28, "weight": 500, "tracking": 0}, "title": {"font": "body", "size": 16, "line": 24, "weight": 600, "tracking": 0.6}, "title-sm": {"font": "body", "size": 15, "line": 22, "weight": 600, "tracking": 0}, "body": {"font": "body", "size": 15, "line": 22, "weight": 400, "tracking": 0}, "body-sm": {"font": "body", "size": 13, "line": 18, "weight": 400, "tracking": 0}, "label": {"font": "body", "size": 12, "line": 16, "weight": 600, "tracking": 0.9}, "caption": {"font": "body", "size": 12, "line": 16, "weight": 500, "tracking": 0.6}}, "space": {"1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48}, "radius": {"sm": 2, "md": 4, "lg": 6, "xl": 8, "full": 9999}, "size": {"control": 48, "touch": 48}, "elevation": {"dark": {"1": "0 1px 2px rgba(0,0,0,.5)", "2": "0 4px 12px rgba(0,0,0,.55)", "3": "0 10px 30px rgba(0,0,0,.6)"}}, "icons": {"set": "lucide", "version": "0.460.0", "stroke": 1.5}, "contrast": [{"theme": "dark", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#e6eaee", "bgHex": "#0f1113", "ratio": 15.65, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#e6eaee", "bgHex": "#15181b", "ratio": 14.74, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#e6eaee", "bgHex": "#1b1f23", "ratio": 13.71, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#e6eaee", "bgHex": "#23282d", "ratio": 12.29, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#b6c0ca", "bgHex": "#0f1113", "ratio": 10.25, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#b6c0ca", "bgHex": "#15181b", "ratio": 9.66, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#b6c0ca", "bgHex": "#1b1f23", "ratio": 8.98, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#b6c0ca", "bgHex": "#23282d", "ratio": 8.06, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#8fd3b6", "bgHex": "#0f1113", "ratio": 10.96, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#8fd3b6", "bgHex": "#15181b", "ratio": 10.32, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#8fd3b6", "bgHex": "#1b1f23", "ratio": 9.6, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "background", "use": "text", "fgHex": "#f4a29b", "bgHex": "#0f1113", "ratio": 9.45, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#f4a29b", "bgHex": "#15181b", "ratio": 8.9, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#f4a29b", "bgHex": "#1b1f23", "ratio": 8.28, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#8d98a3", "bgHex": "#0f1113", "ratio": 6.44, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#8d98a3", "bgHex": "#15181b", "ratio": 6.07, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#8d98a3", "bgHex": "#1b1f23", "ratio": 5.65, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#8d98a3", "bgHex": "#23282d", "ratio": 5.06, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#b7e4d0", "bgHex": "#0f1113", "ratio": 13.53, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#b7e4d0", "bgHex": "#15181b", "ratio": 12.75, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#b7e4d0", "bgHex": "#1b1f23", "ratio": 11.86, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#b7e4d0", "bgHex": "#23282d", "ratio": 10.63, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#1a6e50", "bgHex": "#e6eaee", "ratio": 5.12, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#e6eaee", "bgHex": "#0f1113", "ratio": 15.65, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#0e2d22", "bgHex": "#8fd3b6", "ratio": 8.58, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#dcf3e8", "bgHex": "#1c4a39", "ratio": 8.63, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#f4a29b", "ratio": 7.55, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#fde3e1", "bgHex": "#7a1810", "ratio": 8.78, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#fdf0d0", "bgHex": "#6b4a07", "ratio": 7.11, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#dcf3e2", "bgHex": "#1d5631", "ratio": 7.4, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#dde9fb", "bgHex": "#1b3f73", "ratio": 8.54, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#15181b", "bgHex": "#e6eaee", "ratio": 14.74, "required": 4.5, "pass": true}]}</script>
+
+<style>/*__generated__*/
+.opt-c { --font-display: 'ui-serif', 'New York', 'Iowan Old Style', Georgia, 'Noto Serif', serif; --font-body: 'system-ui', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; --type-display: 700 44px/46px var(--font-display); --type-display-tracking: -0.5px; --type-headline: 700 26px/30px var(--font-display); --type-headline-tracking: 0px; --type-title: 700 20px/26px var(--font-body); --type-title-tracking: 0px; --type-title-sm: 700 16px/22px var(--font-body); --type-title-sm-tracking: 0px; --type-body: 400 17px/26px var(--font-body); --type-body-tracking: 0px; --type-body-sm: 400 15px/22px var(--font-body); --type-body-sm-tracking: 0px; --type-label: 700 15px/20px var(--font-body); --type-label-tracking: 0px; --type-caption: 600 13px/18px var(--font-body); --type-caption-tracking: 0px; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --radius-sm: 8px; --radius-md: 14px; --radius-lg: 22px; --radius-xl: 32px; --radius-full: 9999px; --size-control: 56px; --size-touch: 48px; --icon-stroke: 2.25; --color-background: #110f1a; --color-on-background: #ece9f8; --color-surface: #181527; --color-on-surface: #ece9f8; --color-on-surface-variant: #c4bee0; --color-surface-container: #201c33; --color-surface-container-high: #2a2542; --color-outline: #9d96bd; --color-outline-variant: #3f3860; --color-primary: #d7f25a; --color-on-primary: #2a3305; --color-primary-container: #48560c; --color-on-primary-container: #f3fbc8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #ece9f8; --color-on-inverse-surface: #181527; --color-inverse-primary: #5d7010; --color-focus-ring: #e6f78f; --color-scrim: #000000; --color-tertiary: #ff9d82; --color-on-tertiary: #4a1408; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-c { --color-background: #110f1a; --color-on-background: #ece9f8; --color-surface: #181527; --color-on-surface: #ece9f8; --color-on-surface-variant: #c4bee0; --color-surface-container: #201c33; --color-surface-container-high: #2a2542; --color-outline: #9d96bd; --color-outline-variant: #3f3860; --color-primary: #d7f25a; --color-on-primary: #2a3305; --color-primary-container: #48560c; --color-on-primary-container: #f3fbc8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #ece9f8; --color-on-inverse-surface: #181527; --color-inverse-primary: #5d7010; --color-focus-ring: #e6f78f; --color-scrim: #000000; --color-tertiary: #ff9d82; --color-on-tertiary: #4a1408; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); } }
+:root[data-theme="dark"] .opt-c { --color-background: #110f1a; --color-on-background: #ece9f8; --color-surface: #181527; --color-on-surface: #ece9f8; --color-on-surface-variant: #c4bee0; --color-surface-container: #201c33; --color-surface-container-high: #2a2542; --color-outline: #9d96bd; --color-outline-variant: #3f3860; --color-primary: #d7f25a; --color-on-primary: #2a3305; --color-primary-container: #48560c; --color-on-primary-container: #f3fbc8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #ece9f8; --color-on-inverse-surface: #181527; --color-inverse-primary: #5d7010; --color-focus-ring: #e6f78f; --color-scrim: #000000; --color-tertiary: #ff9d82; --color-on-tertiary: #4a1408; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-c [data-theme-panel="dark"]:not(#_) { color-scheme: dark; --color-background: #110f1a; --color-on-background: #ece9f8; --color-surface: #181527; --color-on-surface: #ece9f8; --color-on-surface-variant: #c4bee0; --color-surface-container: #201c33; --color-surface-container-high: #2a2542; --color-outline: #9d96bd; --color-outline-variant: #3f3860; --color-primary: #d7f25a; --color-on-primary: #2a3305; --color-primary-container: #48560c; --color-on-primary-container: #f3fbc8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #ece9f8; --color-on-inverse-surface: #181527; --color-inverse-primary: #5d7010; --color-focus-ring: #e6f78f; --color-scrim: #000000; --color-tertiary: #ff9d82; --color-on-tertiary: #4a1408; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-c [data-theme-panel="light"]:not(#_) { color-scheme: light; --color-background: #110f1a; --color-on-background: #ece9f8; --color-surface: #181527; --color-on-surface: #ece9f8; --color-on-surface-variant: #c4bee0; --color-surface-container: #201c33; --color-surface-container-high: #2a2542; --color-outline: #9d96bd; --color-outline-variant: #3f3860; --color-primary: #d7f25a; --color-on-primary: #2a3305; --color-primary-container: #48560c; --color-on-primary-container: #f3fbc8; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #dcf3e2; --color-info-container: #1b3f73; --color-on-info-container: #dde9fb; --color-inverse-surface: #ece9f8; --color-on-inverse-surface: #181527; --color-inverse-primary: #5d7010; --color-focus-ring: #e6f78f; --color-scrim: #000000; --color-tertiary: #ff9d82; --color-on-tertiary: #4a1408; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 12px rgba(0,0,0,.55); --elevation-3: 0 10px 30px rgba(0,0,0,.6); }
+.opt-c .t-display { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-c .t-headline { font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.opt-c .t-title { font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.opt-c .t-title-sm { font: var(--type-title-sm); letter-spacing: var(--type-title-sm-tracking); }
+.opt-c .t-body { font: var(--type-body); letter-spacing: var(--type-body-tracking); }
+.opt-c .t-body-sm { font: var(--type-body-sm); letter-spacing: var(--type-body-sm-tracking); }
+.opt-c .t-label { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.opt-c .t-caption { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); }
+/*__end_generated__*/</style>
+<script type="application/json" id="opt-c">{"meta": {"name": "Dinner Bell", "rationale": "Playful and bold: big serif numerals and a loud lime accent make feeding time an event.", "themes": ["dark"]}, "themes": ["dark"], "scope": ".opt-c", "primitives": {"red": {"100": "#fde3e1", "300": "#f4a29b", "800": "#7a1810", "900": "#4d0f0a"}, "amber": {"100": "#fdf0d0", "300": "#f2c46b", "800": "#6b4a07", "900": "#3d2a04"}, "green": {"100": "#dcf3e2", "300": "#86d19c", "800": "#1d5631", "900": "#10331c"}, "blue": {"100": "#dde9fb", "300": "#93b8ef", "800": "#1b3f73", "900": "#0f2645"}, "neutral": {"100": "#ece9f8", "300": "#c4bee0", "400": "#9d96bd", "700": "#3f3860", "800": "#2a2542", "850": "#201c33", "900": "#181527", "950": "#110f1a"}, "lime": {"100": "#f3fbc8", "200": "#e6f78f", "300": "#d7f25a", "600": "#5d7010", "800": "#48560c", "900": "#2a3305"}, "coral": {"300": "#ff9d82", "900": "#4a1408"}}, "roles": {"dark": {"background": "{neutral.950}", "on-background": "{neutral.100}", "surface": "{neutral.900}", "on-surface": "{neutral.100}", "on-surface-variant": "{neutral.300}", "surface-container": "{neutral.850}", "surface-container-high": "{neutral.800}", "outline": "{neutral.400}", "outline-variant": "{neutral.700}", "primary": "{lime.300}", "on-primary": "{lime.900}", "primary-container": "{lime.800}", "on-primary-container": "{lime.100}", "error": "{red.300}", "on-error": "{red.900}", "error-container": "{red.800}", "on-error-container": "{red.100}", "warning-container": "{amber.800}", "on-warning-container": "{amber.100}", "success-container": "{green.800}", "on-success-container": "{green.100}", "info-container": "{blue.800}", "on-info-container": "{blue.100}", "inverse-surface": "{neutral.100}", "on-inverse-surface": "{neutral.900}", "inverse-primary": "{lime.600}", "focus-ring": "{lime.200}", "scrim": "#000000", "tertiary": "{coral.300}", "on-tertiary": "{coral.900}"}}, "resolved": {"dark": {"background": "#110f1a", "on-background": "#ece9f8", "surface": "#181527", "on-surface": "#ece9f8", "on-surface-variant": "#c4bee0", "surface-container": "#201c33", "surface-container-high": "#2a2542", "outline": "#9d96bd", "outline-variant": "#3f3860", "primary": "#d7f25a", "on-primary": "#2a3305", "primary-container": "#48560c", "on-primary-container": "#f3fbc8", "error": "#f4a29b", "on-error": "#4d0f0a", "error-container": "#7a1810", "on-error-container": "#fde3e1", "warning-container": "#6b4a07", "on-warning-container": "#fdf0d0", "success-container": "#1d5631", "on-success-container": "#dcf3e2", "info-container": "#1b3f73", "on-info-container": "#dde9fb", "inverse-surface": "#ece9f8", "on-inverse-surface": "#181527", "inverse-primary": "#5d7010", "focus-ring": "#e6f78f", "scrim": "#000000", "tertiary": "#ff9d82", "on-tertiary": "#4a1408"}}, "font": {"display": {"family": "ui-serif", "fallback": "'New York', 'Iowan Old Style', Georgia, 'Noto Serif', serif"}, "body": {"family": "system-ui", "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"}}, "type": {"display": {"font": "display", "size": 44, "line": 46, "weight": 700, "tracking": -0.5}, "headline": {"font": "display", "size": 26, "line": 30, "weight": 700, "tracking": 0}, "title": {"font": "body", "size": 20, "line": 26, "weight": 700, "tracking": 0}, "title-sm": {"font": "body", "size": 16, "line": 22, "weight": 700, "tracking": 0}, "body": {"font": "body", "size": 17, "line": 26, "weight": 400, "tracking": 0}, "body-sm": {"font": "body", "size": 15, "line": 22, "weight": 400, "tracking": 0}, "label": {"font": "body", "size": 15, "line": 20, "weight": 700, "tracking": 0}, "caption": {"font": "body", "size": 13, "line": 18, "weight": 600, "tracking": 0}}, "space": {"1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48}, "radius": {"sm": 8, "md": 14, "lg": 22, "xl": 32, "full": 9999}, "size": {"control": 56, "touch": 48}, "elevation": {"dark": {"1": "0 1px 2px rgba(0,0,0,.5)", "2": "0 4px 12px rgba(0,0,0,.55)", "3": "0 10px 30px rgba(0,0,0,.6)"}}, "icons": {"set": "lucide", "version": "0.460.0", "stroke": 2.25}, "contrast": [{"theme": "dark", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#ece9f8", "bgHex": "#110f1a", "ratio": 15.88, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#ece9f8", "bgHex": "#181527", "ratio": 14.95, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#ece9f8", "bgHex": "#201c33", "ratio": 13.78, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#ece9f8", "bgHex": "#2a2542", "ratio": 12.19, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#c4bee0", "bgHex": "#110f1a", "ratio": 10.65, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#c4bee0", "bgHex": "#181527", "ratio": 10.03, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#c4bee0", "bgHex": "#201c33", "ratio": 9.24, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#c4bee0", "bgHex": "#2a2542", "ratio": 8.18, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#d7f25a", "bgHex": "#110f1a", "ratio": 15.12, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#d7f25a", "bgHex": "#181527", "ratio": 14.24, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#d7f25a", "bgHex": "#201c33", "ratio": 13.12, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "background", "use": "text", "fgHex": "#f4a29b", "bgHex": "#110f1a", "ratio": 9.47, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#f4a29b", "bgHex": "#181527", "ratio": 8.92, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#f4a29b", "bgHex": "#201c33", "ratio": 8.22, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#9d96bd", "bgHex": "#110f1a", "ratio": 6.8, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#9d96bd", "bgHex": "#181527", "ratio": 6.41, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#9d96bd", "bgHex": "#201c33", "ratio": 5.91, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#9d96bd", "bgHex": "#2a2542", "ratio": 5.22, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#e6f78f", "bgHex": "#110f1a", "ratio": 16.32, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#e6f78f", "bgHex": "#181527", "ratio": 15.37, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#e6f78f", "bgHex": "#201c33", "ratio": 14.17, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#e6f78f", "bgHex": "#2a2542", "ratio": 12.53, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#5d7010", "bgHex": "#ece9f8", "ratio": 4.64, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#ece9f8", "bgHex": "#110f1a", "ratio": 15.88, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#2a3305", "bgHex": "#d7f25a", "ratio": 10.63, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#f3fbc8", "bgHex": "#48560c", "ratio": 7.44, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#f4a29b", "ratio": 7.55, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#fde3e1", "bgHex": "#7a1810", "ratio": 8.78, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#fdf0d0", "bgHex": "#6b4a07", "ratio": 7.11, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#dcf3e2", "bgHex": "#1d5631", "ratio": 7.4, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#dde9fb", "bgHex": "#1b3f73", "ratio": 8.54, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#181527", "bgHex": "#ece9f8", "ratio": 14.95, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-tertiary", "bg": "tertiary", "use": "text", "fgHex": "#4a1408", "bgHex": "#ff9d82", "ratio": 7.45, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "tertiary", "bg": "background", "use": "text", "fgHex": "#ff9d82", "bgHex": "#110f1a", "ratio": 9.39, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "tertiary", "bg": "surface-container", "use": "text", "fgHex": "#ff9d82", "bgHex": "#201c33", "ratio": 8.15, "required": 4.5, "pass": true}]}</script>
+<style>/* Viewer chrome. Deliberately neutral and separate from the app's tokens so it never competes with the design. */
+:root {
+  --v-bg: #f4f4f5; --v-panel: #ffffff; --v-text: #18181b; --v-muted: #52525b; --v-line: #d4d4d8;
+  --v-accent: #1d4ed8; --v-on-accent: #ffffff; --v-pass: #166534; --v-pass-bg: #dcfce7; --v-fail: #991b1b; --v-fail-bg: #fee2e2;
+  --v-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --v-mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --v-bg: #0f0f11; --v-panel: #18181b; --v-text: #f4f4f5; --v-muted: #a1a1aa; --v-line: #3f3f46; --v-accent: #93c5fd; --v-on-accent: #0b1220; --v-pass: #86efac; --v-pass-bg: #14532d; --v-fail: #fca5a5; --v-fail-bg: #7f1d1d; }
+}
+:root[data-theme="dark"] { --v-bg: #0f0f11; --v-panel: #18181b; --v-text: #f4f4f5; --v-muted: #a1a1aa; --v-line: #3f3f46; --v-accent: #93c5fd; --v-on-accent: #0b1220; --v-pass: #86efac; --v-pass-bg: #14532d; --v-fail: #fca5a5; --v-fail-bg: #7f1d1d; }
+
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--v-bg); color: var(--v-text); font: 14px/1.5 var(--v-font); }
+
+.v-app { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
+.v-nav { position: sticky; top: 0; height: 100vh; overflow: auto; border-right: 1px solid var(--v-line); background: var(--v-panel); padding: 20px 12px; }
+.v-nav h1 { font-size: 15px; margin: 0 8px 16px; }
+.v-nav .v-group { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--v-muted); margin: 16px 8px 4px; }
+.v-nav a { display: block; padding: 6px 8px; border-radius: 6px; color: var(--v-text); text-decoration: none; }
+.v-nav a:hover { background: var(--v-bg); }
+.v-nav a[aria-current="page"] { background: var(--v-accent); color: var(--v-on-accent); }
+.v-main { min-width: 0; padding: 0 32px 64px; }
+.v-toolbar { position: sticky; top: 0; z-index: 50; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: flex-end; padding: 12px 0; background: var(--v-bg); border-bottom: 1px solid var(--v-line); margin-bottom: 24px; }
+.v-toolbar .v-title { margin-right: auto; font-weight: 600; }
+.v-seg { display: inline-flex; border: 1px solid var(--v-line); border-radius: 8px; overflow: hidden; background: var(--v-panel); }
+.v-seg button { font: inherit; border: 0; background: none; color: var(--v-text); padding: 6px 12px; min-height: 32px; cursor: pointer; }
+.v-seg button[aria-pressed="true"] { background: var(--v-accent); color: var(--v-on-accent); }
+.v-seg button:focus-visible, .v-tabs button:focus-visible, .v-nav a:focus-visible { outline: 2px solid var(--v-accent); outline-offset: 2px; }
+
+.v-page > h1 { font-size: 28px; margin: 8px 0 4px; }
+.v-page > .v-lead { color: var(--v-muted); max-width: 70ch; margin: 0 0 32px; }
+.v-section { margin: 40px 0; }
+.v-section > h2 { font-size: 20px; margin: 0 0 4px; }
+.v-section > p { color: var(--v-muted); max-width: 72ch; margin: 0 0 16px; }
+.v-card { background: var(--v-panel); border: 1px solid var(--v-line); border-radius: 12px; padding: 20px; }
+.v-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.v-label { font-size: 12px; color: var(--v-muted); font-family: var(--v-mono); }
+.v-specimen { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; padding: 20px; border-radius: 12px; border: 1px solid var(--v-line); background: var(--color-background); color: var(--color-on-background); }
+.v-specimen > figure { margin: 0; display: grid; gap: 8px; justify-items: start; }
+.v-specimen figcaption { font: 12px/1.4 var(--v-mono); color: var(--color-on-surface-variant); }
+.v-note { font-size: 13px; color: var(--v-muted); border-left: 3px solid var(--v-line); padding: 4px 12px; margin: 8px 0; max-width: 80ch; }
+
+/* Screens and device frames */
+.v-screen { margin: 48px 0; }
+.v-screen > h2 { font-size: 20px; margin: 0; }
+.v-screen > .v-purpose { color: var(--v-muted); margin: 2px 0 12px; max-width: 72ch; }
+.v-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.v-tabs button { font: inherit; font-size: 13px; border: 1px solid var(--v-line); background: var(--v-panel); color: var(--v-text); border-radius: 999px; padding: 4px 12px; min-height: 30px; cursor: pointer; }
+.v-tabs button[aria-pressed="true"] { background: var(--v-accent); border-color: var(--v-accent); color: var(--v-on-accent); }
+.v-stage { overflow-x: auto; padding-bottom: 8px; }
+.v-frame { position: relative; container-type: inline-size; overflow: auto; border: 1px solid var(--v-line); border-radius: 20px; background: var(--color-background); color: var(--color-on-background); width: 390px; height: 844px; flex: none; }
+.v-frame[data-viewport="tablet"] { width: 820px; height: 1180px; border-radius: 16px; }
+.v-frame[data-viewport="desktop"] { width: 1280px; height: 800px; border-radius: 10px; }
+.v-frame[data-viewport="auto"] { width: 100%; height: auto; }
+.v-frame > .v-state { min-height: 100%; }
+.v-state-note { margin-top: 12px; max-width: 80ch; font-size: 13px; color: var(--v-muted); }
+.v-state-note strong { color: var(--v-text); }
+.v-pair { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+
+/* Foundation renderers */
+.v-ramp { display: grid; grid-template-columns: 120px repeat(auto-fit, minmax(56px, 1fr)); gap: 4px; align-items: stretch; margin-bottom: 6px; }
+.v-ramp > span:first-child { font-family: var(--v-mono); font-size: 12px; align-self: center; }
+.v-sw { border-radius: 6px; min-height: 48px; padding: 4px; font: 10px/1.2 var(--v-mono); display: flex; flex-direction: column; justify-content: flex-end; }
+.v-roles { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.v-role { border: 1px solid var(--v-line); border-radius: 10px; overflow: hidden; background: var(--v-panel); }
+.v-role > div:first-child { height: 56px; display: flex; align-items: center; padding: 0 12px; font-weight: 600; }
+.v-role > div:last-child { padding: 8px 12px; font: 12px/1.5 var(--v-mono); }
+.v-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.v-table th, .v-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--v-line); vertical-align: middle; }
+.v-table th { color: var(--v-muted); font-weight: 500; }
+.v-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.v-badge.pass { background: var(--v-pass-bg); color: var(--v-pass); }
+.v-badge.fail { background: var(--v-fail-bg); color: var(--v-fail); }
+.v-sample { display: inline-block; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+.v-type-row { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--v-line); align-items: baseline; }
+.v-type-row .v-label { line-height: 1.4; }
+.v-type-row > div:last-child { overflow-wrap: anywhere; color: var(--color-on-surface); }
+.v-bar { height: 16px; background: var(--v-accent); border-radius: 3px; }
+.v-box { width: 88px; height: 64px; background: var(--color-primary-container); border: 1px solid var(--color-outline); }
+.v-elev { width: 140px; height: 88px; border-radius: 12px; background: var(--color-surface-container-high); display: grid; place-items: center; color: var(--color-on-surface); }
+.v-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; color: var(--color-on-surface); }
+.v-icons > div { display: grid; justify-items: center; gap: 6px; padding: 12px 4px; border-radius: 8px; background: var(--color-surface); font: 11px var(--v-mono); color: var(--color-on-surface-variant); }
+
+/* Icons from either supported set */
+svg.lucide { width: 1.25em; height: 1.25em; stroke-width: var(--icon-stroke, 2); flex: none; vertical-align: middle; }
+[class^="material-symbols-"] { font-size: 1.25em; line-height: 1; vertical-align: middle; flex: none; }
+
+/* Options mode */
+.v-options { max-width: 1440px; margin: 0 auto; padding: 0 32px 64px; }
+.v-option { padding: 32px 0; border-bottom: 1px solid var(--v-line); }
+.v-option > header h2 { font-size: 26px; margin: 0; }
+.v-option > header p { color: var(--v-muted); max-width: 75ch; margin: 4px 0 0; }
+
+@media (max-width: 760px) {
+  .v-app { grid-template-columns: 1fr; }
+  .v-nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--v-line); }
+  .v-main, .v-options { padding: 0 16px 48px; }
+  .v-type-row { grid-template-columns: 1fr; gap: 4px; }
+}
+</style>
+<style>/* Starter component library. Token-driven only: no literal colors, sizes come from --space/--size/--radius.
+   Copy into src/ and restyle to the chosen option's character; keep class names so screens stay consistent.
+   Showcase states with .is-hover / .is-focus / .is-pressed / .is-loading / .is-error next to the real pseudo-classes. */
+
+.app { font: var(--type-body); letter-spacing: var(--type-body-tracking); background: var(--color-background); color: var(--color-on-background); min-height: 100%; display: flex; flex-direction: column; }
+.app :focus-visible, .is-focus { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.app *, .app *::before, .app *::after { box-sizing: border-box; }
+.num { font-variant-numeric: tabular-nums; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.muted { color: var(--color-on-surface-variant); }
+.stack { display: flex; flex-direction: column; gap: var(--space-3); }
+.row { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
+.content { padding: var(--space-4); flex: 1; }
+
+/* Buttons */
+.btn { --btn-bg: var(--color-primary); --btn-fg: var(--color-on-primary); display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: var(--size-control); min-width: var(--size-touch); padding: 0 var(--space-5); border: 0; border-radius: var(--radius-full);
+  background: var(--btn-bg); color: var(--btn-fg); font: var(--type-label); letter-spacing: var(--type-label-tracking); cursor: pointer; text-decoration: none; position: relative; }
+.btn:hover, .btn.is-hover { background: color-mix(in srgb, var(--btn-fg) 8%, var(--btn-bg)); }
+.btn:active, .btn.is-pressed { background: color-mix(in srgb, var(--btn-fg) 14%, var(--btn-bg)); }
+.btn.secondary { --btn-bg: var(--color-primary-container); --btn-fg: var(--color-on-primary-container); }
+.btn.outline { --btn-bg: transparent; --btn-fg: var(--color-primary); box-shadow: inset 0 0 0 1px var(--color-outline); }
+.btn.text { --btn-bg: transparent; --btn-fg: var(--color-primary); padding: 0 var(--space-3); }
+.btn.outline:hover, .btn.text:hover, .btn.outline.is-hover, .btn.text.is-hover { background: color-mix(in srgb, var(--color-primary) 8%, transparent); }
+.btn.danger { --btn-bg: var(--color-error); --btn-fg: var(--color-on-error); }
+.btn.danger-text { --btn-bg: transparent; --btn-fg: var(--color-error); }
+.btn[disabled], .btn.is-disabled { background: color-mix(in srgb, var(--color-on-surface) 12%, transparent); color: color-mix(in srgb, var(--color-on-surface) 38%, transparent); box-shadow: none; cursor: not-allowed; }
+.btn.is-loading { color: transparent; pointer-events: none; }
+.btn.is-loading::after { content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--btn-fg); border-right-color: transparent; animation: spin .8s linear infinite; }
+.btn.block { width: 100%; }
+.icon-btn { display: inline-grid; place-items: center; width: var(--size-touch); height: var(--size-touch); border: 0; border-radius: var(--radius-full); background: transparent; color: var(--color-on-surface-variant); cursor: pointer; }
+.icon-btn:hover, .icon-btn.is-hover { background: color-mix(in srgb, var(--color-on-surface) 8%, transparent); }
+.fab { position: absolute; right: var(--space-4); bottom: var(--space-4); height: 56px; min-width: 56px; padding: 0 var(--space-4); border: 0; border-radius: var(--radius-lg); background: var(--color-primary-container); color: var(--color-on-primary-container); box-shadow: var(--elevation-3); display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-label); cursor: pointer; }
+
+/* Text fields */
+.field { display: grid; gap: var(--space-1); min-width: 0; }
+.field > label { font: var(--type-label); color: var(--color-on-surface); }
+.field .control { display: flex; align-items: center; gap: var(--space-2); min-height: var(--size-control); padding: 0 var(--space-3); border-radius: var(--radius-md);
+  background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.field .control:focus-within, .field.is-focus .control { box-shadow: inset 0 0 0 2px var(--color-primary); }
+.field input, .field textarea, .field select { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: inherit; font: var(--type-body); padding: var(--space-3) 0; }
+.field input::placeholder, .field textarea::placeholder { color: var(--color-on-surface-variant); }
+.field .help { font: var(--type-caption); color: var(--color-on-surface-variant); display: flex; gap: var(--space-1); align-items: flex-start; }
+.field .help .count { margin-left: auto; font-variant-numeric: tabular-nums; }
+.field.is-error .control { box-shadow: inset 0 0 0 2px var(--color-error); }
+.field.is-error .help { color: var(--color-error); }
+.field.is-disabled .control { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-on-surface) 12%, transparent); color: color-mix(in srgb, var(--color-on-surface) 38%, transparent); }
+.field.is-disabled > label { color: color-mix(in srgb, var(--color-on-surface) 38%, transparent); }
+
+/* Selection controls: real inputs, so they keep native semantics */
+.check { display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--size-touch); cursor: pointer; }
+.check input { width: 20px; height: 20px; margin: 0; accent-color: var(--color-primary); }
+.switch { position: relative; display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--size-touch); cursor: pointer; }
+.switch input { appearance: none; width: 52px; height: 32px; margin: 0; border-radius: var(--radius-full); background: var(--color-surface-container-high); box-shadow: inset 0 0 0 2px var(--color-outline); cursor: pointer; position: relative; }
+.switch input::after { content: ""; position: absolute; top: 8px; left: 8px; width: 16px; height: 16px; border-radius: 50%; background: var(--color-outline); transition: transform .15s; }
+.switch input:checked { background: var(--color-primary); box-shadow: none; }
+.switch input:checked::after { transform: translateX(20px); width: 24px; height: 24px; top: 4px; left: 4px; background: var(--color-on-primary); }
+.chip { display: inline-flex; align-items: center; gap: var(--space-1); min-height: 32px; padding: 0 var(--space-3); border-radius: var(--radius-sm); border: 0; box-shadow: inset 0 0 0 1px var(--color-outline); background: transparent; color: var(--color-on-surface-variant); font: var(--type-label); cursor: pointer; }
+.chip[aria-pressed="true"], .chip.is-selected { background: var(--color-primary-container); color: var(--color-on-primary-container); box-shadow: none; }
+.segmented { display: inline-flex; border-radius: var(--radius-full); box-shadow: inset 0 0 0 1px var(--color-outline); overflow: hidden; }
+.segmented button { min-height: 40px; padding: 0 var(--space-4); border: 0; background: transparent; color: var(--color-on-surface); font: var(--type-label); cursor: pointer; }
+.segmented button[aria-pressed="true"] { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+
+/* Surfaces and lists */
+.card { background: var(--color-surface-container); color: var(--color-on-surface); border-radius: var(--radius-lg); padding: var(--space-4); min-width: 0; }
+.card.elevated { background: var(--color-surface); box-shadow: var(--elevation-1); }
+.list { list-style: none; margin: 0; padding: 0; }
+.list-item { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: var(--space-2) var(--space-4); color: var(--color-on-surface); text-decoration: none; }
+.list-item + .list-item { border-top: 1px solid var(--color-outline-variant); }
+.list-item .text { flex: 1; min-width: 0; }
+.list-item .text > :first-child { font: var(--type-body); }
+.list-item .text > :nth-child(2) { font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.list-item:hover, .list-item.is-hover { background: color-mix(in srgb, var(--color-on-surface) 6%, transparent); }
+.list-header { position: sticky; top: 0; z-index: 1; padding: var(--space-2) var(--space-4); font: var(--type-label); color: var(--color-on-surface-variant); background: var(--color-background); }
+.avatar { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; background: var(--color-primary-container); color: var(--color-on-primary-container); font: var(--type-label); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: var(--radius-full); background: var(--color-error); color: var(--color-on-error); font: var(--type-caption); font-variant-numeric: tabular-nums; }
+.tag { display: inline-flex; align-items: center; gap: var(--space-1); padding: 2px var(--space-2); border-radius: var(--radius-sm); font: var(--type-caption); background: var(--color-surface-container-high); color: var(--color-on-surface); }
+.divider { border: 0; border-top: 1px solid var(--color-outline-variant); margin: 0; }
+
+/* App chrome */
+.topbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: var(--space-2); min-height: 64px; padding: 0 var(--space-2); background: var(--color-surface); color: var(--color-on-surface); }
+.topbar .title { flex: 1; min-width: 0; padding-left: var(--space-2); font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.bottom-nav { position: sticky; bottom: 0; z-index: 5; display: flex; background: var(--color-surface-container); margin-top: auto; }
+.bottom-nav a { flex: 1; display: grid; justify-items: center; gap: 2px; padding: var(--space-2) 0 var(--space-3); min-height: 64px; color: var(--color-on-surface-variant); text-decoration: none; font: var(--type-caption); }
+.bottom-nav a[aria-current="page"] { color: var(--color-on-surface); }
+.bottom-nav a[aria-current="page"] .ind { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.bottom-nav .ind { display: grid; place-items: center; width: 56px; height: 32px; border-radius: var(--radius-full); }
+.sidebar { width: 260px; flex: none; padding: var(--space-3); background: var(--color-surface-container); display: flex; flex-direction: column; gap: 2px; }
+.sidebar a { display: flex; align-items: center; gap: var(--space-3); min-height: 44px; padding: 0 var(--space-3); border-radius: var(--radius-full); color: var(--color-on-surface-variant); text-decoration: none; font: var(--type-label); }
+.sidebar a[aria-current="page"] { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+
+/* Feedback: the error framework tiers (see references/error-framework.md) */
+.callout { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font: var(--type-body-sm); }
+.callout .body { flex: 1; min-width: 0; }
+.callout .body > strong { display: block; font: var(--type-label); }
+.callout.info { background: var(--color-info-container); color: var(--color-on-info-container); }
+.callout.warning { background: var(--color-warning-container); color: var(--color-on-warning-container); }
+.callout.error { background: var(--color-error-container); color: var(--color-on-error-container); }
+.callout.success { background: var(--color-success-container); color: var(--color-on-success-container); }
+.callout .btn.text { --btn-fg: currentColor; min-height: 36px; }
+.snackbar-host { position: absolute; left: var(--space-4); right: var(--space-4); bottom: var(--space-4); z-index: 30; display: flex; justify-content: center; pointer-events: none; }
+.snackbar { pointer-events: auto; display: flex; align-items: center; gap: var(--space-3); width: min(100%, 560px); min-height: 48px; padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); border-radius: var(--radius-sm);
+  background: var(--color-inverse-surface); color: var(--color-on-inverse-surface); box-shadow: var(--elevation-3); font: var(--type-body-sm); }
+.snackbar .msg { flex: 1; min-width: 0; }
+.snackbar .btn.text { --btn-fg: var(--color-inverse-primary); min-height: 40px; }
+.overlay { position: absolute; inset: 0; z-index: 40; display: grid; place-items: center; padding: var(--space-6); background: color-mix(in srgb, var(--color-scrim) 40%, transparent); }
+.dialog { width: min(100%, 400px); max-height: 100%; overflow: auto; padding: var(--space-6); border-radius: var(--radius-xl, var(--radius-lg)); background: var(--color-surface-container-high); color: var(--color-on-surface); box-shadow: var(--elevation-3); display: grid; gap: var(--space-4); }
+.dialog h2 { margin: 0; font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.dialog p { margin: 0; color: var(--color-on-surface-variant); }
+.dialog .actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2); }
+.sheet-overlay { align-items: end; padding: 0; }
+.sheet { width: 100%; max-height: 90%; overflow: auto; padding: var(--space-3) var(--space-4) var(--space-6); border-radius: var(--radius-xl, var(--radius-lg)) var(--radius-xl, var(--radius-lg)) 0 0; background: var(--color-surface-container-high); color: var(--color-on-surface); }
+.sheet::before { content: ""; display: block; width: 32px; height: 4px; margin: 0 auto var(--space-4); border-radius: 2px; background: var(--color-outline); }
+.form-summary { scroll-margin-top: 80px; }
+.form-summary ul { margin: var(--space-1) 0 0; padding-left: var(--space-5); }
+.form-summary a { color: inherit; }
+
+/* Loading */
+.progress { height: 4px; background: var(--color-surface-container-high); overflow: hidden; }
+.progress::after { content: ""; display: block; height: 100%; width: 40%; background: var(--color-primary); animation: indeterminate 1.4s ease-in-out infinite; }
+.spinner { width: 32px; height: 32px; border-radius: 50%; border: 3px solid var(--color-primary); border-right-color: transparent; animation: spin .8s linear infinite; }
+.skeleton { border-radius: var(--radius-sm); background: var(--color-surface-container-high); position: relative; overflow: hidden; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-surface) 60%, transparent), transparent); animation: shimmer 1.4s infinite; }
+.skeleton.line { height: 12px; }
+.skeleton.circle { border-radius: 50%; }
+
+/* Whole-area states */
+.empty, .screen-error { flex: 1; display: grid; place-content: center; justify-items: center; gap: var(--space-3); padding: var(--space-8) var(--space-6); text-align: center; }
+.empty h2, .screen-error h2 { margin: 0; font: var(--type-title); letter-spacing: var(--type-title-tracking); color: var(--color-on-surface); }
+.empty p, .screen-error p { margin: 0; max-width: 36ch; color: var(--color-on-surface-variant); }
+.empty .art, .screen-error .art { width: 160px; height: 120px; color: var(--color-primary); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes indeterminate { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+@keyframes shimmer { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .app *, .app *::before, .app *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition: none !important; } }
+</style>
+<style>/* Shared pieces of the Home screen */
+.home .topbar { background: transparent; min-height: 56px; padding: 0 var(--space-4); }
+.home .topbar .title { padding: 0; font: var(--type-title-sm); }
+.conn { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--type-caption); color: var(--color-on-surface-variant); }
+.conn svg { width: 14px; height: 14px; }
+.home .content { display: flex; flex-direction: column; gap: var(--space-5); padding-top: 0; }
+.hero h1 { margin: var(--space-1) 0 var(--space-3); font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.hero h1 em { font-style: normal; color: var(--color-primary); }
+.eyebrow, .sub { margin: 0; color: var(--color-on-surface-variant); }
+.eyebrow { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.sec { margin: 0 0 var(--space-1); font: var(--type-label); letter-spacing: var(--type-label-tracking); color: var(--color-on-surface-variant); }
+.today .list-item { padding-left: 0; padding-right: 0; }
+.today .time { width: 80px; flex: none; font: var(--type-title-sm); }
+.today .next .time { color: var(--color-on-surface-variant); }
+.today .next-tag { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.today [data-icon], .today .list-item > svg { color: var(--color-on-surface-variant); }
+.feedpanel { display: grid; gap: var(--space-3); padding: var(--space-4); background: var(--color-surface-container); }
+.portion { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.plabel { font: var(--type-title-sm); }
+.stepper { display: flex; align-items: center; gap: var(--space-2); }
+.stepper .icon-btn { box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.stepper .val { min-width: 44px; text-align: center; font: var(--type-headline); }
+.btn.feed { min-height: 64px; font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.feedstatus { display: grid; gap: 2px; }
+.feedstatus strong { font: var(--type-title-sm); }
+.bar { height: 8px; border-radius: var(--radius-full); background: var(--color-outline-variant); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--color-primary); }
+.spec-static { position: static; }
+.spec-col { display: grid; gap: var(--space-3); width: 320px; align-content: start; }
+
+/* A · Warm Bowl */
+.opt-a .kibbles { display: flex; gap: 6px; margin-bottom: var(--space-3); }
+.opt-a .kibbles span { width: 26px; height: 14px; border-radius: var(--radius-full); background: var(--color-primary); }
+.opt-a .kibbles span.off { background: var(--color-surface-container-high); }
+.opt-a .today { background: var(--color-surface-container); border-radius: var(--radius-lg); padding: var(--space-3) var(--space-4) var(--space-1); }
+.opt-a .feedpanel { margin: 0 var(--space-3) var(--space-3); border-radius: var(--radius-xl); background: var(--color-surface-container-high); }
+.opt-a .bottom-nav { background: var(--color-background); }
+
+/* B · Quiet Appliance */
+.opt-b .eyebrow, .opt-b .sec, .opt-b .stats dt, .opt-b .btn, .opt-b .plabel, .opt-b .tag { text-transform: uppercase; }
+.opt-b .plabel { font: var(--type-label); letter-spacing: var(--type-label-tracking); color: var(--color-on-surface-variant); }
+.opt-b .stats { display: grid; grid-template-columns: 1fr 1fr 1.4fr; margin: var(--space-3) 0 0; border-top: 1px solid var(--color-outline-variant); border-bottom: 1px solid var(--color-outline-variant); }
+.opt-b .stats div { padding: var(--space-3) 0 var(--space-3) var(--space-3); border-left: 1px solid var(--color-outline-variant); }
+.opt-b .stats div:first-child { border-left: 0; padding-left: 0; }
+.opt-b .stats dt { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); color: var(--color-on-surface-variant); }
+.opt-b .stats dd { margin: var(--space-1) 0 0; font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-b .stats div:last-child dd { color: var(--color-primary); }
+.opt-b .today .time, .opt-b .list-item .num { font-family: var(--font-display); }
+.opt-b .feedpanel { background: var(--color-background); border-top: 1px solid var(--color-outline-variant); }
+.opt-b .btn { border-radius: var(--radius-md); }
+.opt-b .seg5 { display: grid; grid-template-columns: repeat(5, 44px); gap: var(--space-1); }
+.opt-b .seg5 button { height: 44px; border: 0; border-radius: var(--radius-sm); background: transparent; box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); font: var(--type-title-sm); font-family: var(--font-display); cursor: pointer; }
+.opt-b .seg5 button[aria-pressed="true"] { background: var(--color-primary); color: var(--color-on-primary); box-shadow: none; }
+.opt-b .bottom-nav { background: var(--color-background); border-top: 1px solid var(--color-outline-variant); }
+.opt-b .bottom-nav .ind { border-radius: var(--radius-sm); }
+.opt-b .bar { height: 4px; border-radius: 0; }
+.opt-b .card, .opt-b .dialog { box-shadow: inset 0 0 0 1px var(--color-outline-variant); }
+
+/* C · Dinner Bell */
+.opt-c .hero { display: flex; align-items: center; gap: var(--space-4); }
+.opt-c .bignum { font-family: var(--font-display); font-weight: 700; font-size: 120px; line-height: .85; color: var(--color-primary); }
+.opt-c .hero h1 { font: var(--type-headline); margin: 2px 0 var(--space-1); }
+.opt-c .eyebrow { color: var(--color-tertiary); }
+.opt-c .sec { margin-bottom: var(--space-2); font: var(--type-headline); color: var(--color-on-background); }
+.opt-c .today .list-item { background: var(--color-surface-container); border-radius: var(--radius-md); padding: var(--space-1) var(--space-4); min-height: 52px; margin-bottom: 6px; }
+.opt-c .today .list-item + .list-item { border-top: 0; }
+.opt-c .today .next-tag { background: var(--color-tertiary); color: var(--color-on-tertiary); }
+.opt-c .home .content { gap: var(--space-4); }
+.opt-c .feedpanel { border-radius: var(--radius-xl) var(--radius-xl) 0 0; background: var(--color-surface-container-high); }
+.opt-c .stepper .val { font: var(--type-display); }
+.opt-c .btn.feed { min-height: 68px; }
+.opt-c .bottom-nav { background: var(--color-surface-container-high); }
+
+/* Fixes for the comparison page */
+.list-item .text > * { display: block; }
+.v-specimen.app { flex-direction: row; min-height: 0; gap: var(--space-6); }
+.opt-b .stats small { margin-left: var(--space-1); font: var(--type-caption); letter-spacing: var(--type-caption-tracking); color: var(--color-on-surface-variant); }
+</style>
+<script>window.DESIGN = { app: "PetFeeder · Round 1", mode: "options", themes: ["dark"] };</script>
+<div class="v-options">
+<section class="v-option opt-a" data-tokens="opt-a" id="opt-a"><header><h2>A · Warm Bowl</h2><p>Warm and friendly. Feels like a household product that knows your cat: a sentence instead of a number, soft shapes, apricot on warm charcoal.</p>
+<p class="v-label">Mood: warm, soft, personal · Type: rounded system font on iPhone, system sans elsewhere · Icons: Lucide</p></header>
+<div class="v-section"><h2>Signature screen: Home, idle and while feeding</h2><div class="v-pair">
+<div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><p class="eyebrow">Thursday, 3 December</p><h1>Milo was fed <em>3 times</em> today</h1>
+  <div class="kibbles" role="img" aria-label="5 of 7 planned portions given"><span></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div>
+  <p class="sub">5 portions so far · last at 4:10 PM</p></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="portion"><span class="plabel">Portions</span><div class="stepper"><button class="icon-btn" aria-label="One portion less"><i data-icon="minus"></i></button><span class="val num" aria-live="polite">2</span><button class="icon-btn" aria-label="One portion more"><i data-icon="plus"></i></button></div></div>
+        <button class="btn block feed"><i data-icon="paw-print"></i> Feed Milo now</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div><div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><p class="eyebrow">Thursday, 3 December</p><h1>Milo was fed <em>3 times</em> today</h1>
+  <div class="kibbles" role="img" aria-label="5 of 7 planned portions given"><span></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div>
+  <p class="sub">5 portions so far · last at 4:10 PM</p></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="feedstatus"><strong>Feeding 2 portions…</strong><span class="muted">About 20 seconds left</span></div>
+        <div class="bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"><span style="width:45%"></span></div>
+        <button class="btn block danger feed"><i data-icon="square"></i> Stop</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div></div></div>
+<div class="v-section"><h2>Core components</h2><div class="v-specimen app">
+<div class="spec-col"><button class="btn block">Feed Milo now</button><button class="btn secondary block">Test feed</button><button class="btn outline block">Add a feed time</button>
+ <div class="row"><button class="btn text">Cancel</button><button class="btn danger">Stop</button><button class="btn" disabled>Save</button></div>
+ <div class="row"><button class="chip is-selected">Scheduled</button><button class="chip">By hand</button><button class="chip">Missed</button></div></div>
+<div class="spec-col"><div class="field"><label>Home WiFi</label><div class="control"><input value="PERIQUITO"></div></div>
+ <div class="field is-error"><label>WiFi password</label><div class="control"><input type="password" value="hunter2hunter"></div><span class="help">That password didn't work. Check it and try again.</span></div>
+ <div class="card"><ul class="list"><li class="list-item" style="padding-left:0;padding-right:0"><span class="text"><span class="num">7:00 AM</span><span>2 portions · every day</span></span><label class="switch"><input type="checkbox" checked aria-label="7:00 AM feed on"></label></li>
+ <li class="list-item" style="padding-left:0;padding-right:0"><span class="text"><span class="num">10:00 PM</span><span>1 portion · every day</span></span><label class="switch"><input type="checkbox" aria-label="10:00 PM feed on"></label></li></ul></div></div>
+<div class="spec-col"><div class="callout warning"><i data-icon="clock-alert"></i><div class="body"><strong>The clock isn't set</strong>The schedule is paused until the feeder gets the time from the internet.</div></div>
+ <div class="callout error"><i data-icon="circle-alert"></i><div class="body"><strong>12:30 PM feed was missed</strong>The feeder was switched off.</div></div>
+ <div class="snackbar-host spec-static"><div class="snackbar"><span class="msg">Milo got 2 portions</span><button class="btn text">OK</button></div></div></div>
+<div class="spec-col"><div class="dialog"><h2>Reset WiFi?</h2><p>The feeder will forget your home WiFi and open its own PetFeeder network so you can set it up again. The schedule and log are kept.</p>
+ <div class="actions"><button class="btn text">Cancel</button><button class="btn danger">Reset WiFi</button></div></div></div></div></div>
+<div class="v-section"><h2>Color</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>Contrast (WCAG 2.2 AA)</h2><div data-render="contrast"></div></div>
+<div class="v-section"><h2>Typography</h2><div class="v-card" data-render="type" data-sample="Milo was fed 3 times today"></div></div>
+<div class="v-section"><h2>Shape, elevation, icons</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="house,calendar-clock,history,settings,paw-print,minus,plus,square,wifi,check,clock-alert,circle-alert"></div></div>
+</section>
+<section class="v-option opt-b" data-tokens="opt-b" id="opt-b"><header><h2>B · Quiet Appliance</h2><p>Calm and minimal. Reads like the display of a well-made appliance: numbers first, hairlines instead of cards, one quiet mint accent.</p>
+<p class="v-label">Mood: calm, precise, quiet · Type: system monospace for numbers, system sans for text · Icons: Lucide</p></header>
+<div class="v-section"><h2>Signature screen: Home, idle and while feeding</h2><div class="v-pair">
+<div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><p class="eyebrow">Milo · Thu 3 Dec</p>
+  <dl class="stats"><div><dt>Feeds today</dt><dd class="num">3</dd></div><div><dt>Portions</dt><dd class="num">5</dd></div><div><dt>Next feed</dt><dd class="num">6:30<small>PM</small></dd></div></dl></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="portion"><span class="plabel">Portions</span><div class="seg5" role="group" aria-label="Portions"><button aria-pressed="false">1</button><button aria-pressed="true">2</button><button aria-pressed="false">3</button><button aria-pressed="false">4</button><button aria-pressed="false">5</button></div></div>
+        <button class="btn block feed"><i data-icon="paw-print"></i> Feed Milo now</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div><div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><p class="eyebrow">Milo · Thu 3 Dec</p>
+  <dl class="stats"><div><dt>Feeds today</dt><dd class="num">3</dd></div><div><dt>Portions</dt><dd class="num">5</dd></div><div><dt>Next feed</dt><dd class="num">6:30<small>PM</small></dd></div></dl></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="feedstatus"><strong>Feeding 2 portions…</strong><span class="muted">About 20 seconds left</span></div>
+        <div class="bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"><span style="width:45%"></span></div>
+        <button class="btn block danger feed"><i data-icon="square"></i> Stop</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div></div></div>
+<div class="v-section"><h2>Core components</h2><div class="v-specimen app">
+<div class="spec-col"><button class="btn block">Feed Milo now</button><button class="btn secondary block">Test feed</button><button class="btn outline block">Add a feed time</button>
+ <div class="row"><button class="btn text">Cancel</button><button class="btn danger">Stop</button><button class="btn" disabled>Save</button></div>
+ <div class="row"><button class="chip is-selected">Scheduled</button><button class="chip">By hand</button><button class="chip">Missed</button></div></div>
+<div class="spec-col"><div class="field"><label>Home WiFi</label><div class="control"><input value="PERIQUITO"></div></div>
+ <div class="field is-error"><label>WiFi password</label><div class="control"><input type="password" value="hunter2hunter"></div><span class="help">That password didn't work. Check it and try again.</span></div>
+ <div class="card"><ul class="list"><li class="list-item" style="padding-left:0;padding-right:0"><span class="text"><span class="num">7:00 AM</span><span>2 portions · every day</span></span><label class="switch"><input type="checkbox" checked aria-label="7:00 AM feed on"></label></li>
+ <li class="list-item" style="padding-left:0;padding-right:0"><span class="text"><span class="num">10:00 PM</span><span>1 portion · every day</span></span><label class="switch"><input type="checkbox" aria-label="10:00 PM feed on"></label></li></ul></div></div>
+<div class="spec-col"><div class="callout warning"><i data-icon="clock-alert"></i><div class="body"><strong>The clock isn't set</strong>The schedule is paused until the feeder gets the time from the internet.</div></div>
+ <div class="callout error"><i data-icon="circle-alert"></i><div class="body"><strong>12:30 PM feed was missed</strong>The feeder was switched off.</div></div>
+ <div class="snackbar-host spec-static"><div class="snackbar"><span class="msg">Milo got 2 portions</span><button class="btn text">OK</button></div></div></div>
+<div class="spec-col"><div class="dialog"><h2>Reset WiFi?</h2><p>The feeder will forget your home WiFi and open its own PetFeeder network so you can set it up again. The schedule and log are kept.</p>
+ <div class="actions"><button class="btn text">Cancel</button><button class="btn danger">Reset WiFi</button></div></div></div></div></div>
+<div class="v-section"><h2>Color</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>Contrast (WCAG 2.2 AA)</h2><div data-render="contrast"></div></div>
+<div class="v-section"><h2>Typography</h2><div class="v-card" data-render="type" data-sample="Milo was fed 3 times today"></div></div>
+<div class="v-section"><h2>Shape, elevation, icons</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="house,calendar-clock,history,settings,paw-print,minus,plus,square,wifi,check,clock-alert,circle-alert"></div></div>
+</section>
+<section class="v-option opt-c" data-tokens="opt-c" id="opt-c"><header><h2>C · Dinner Bell</h2><p>Playful and bold. A huge serif numeral and a loud lime accent turn feeding time into an event; the boldest of the three.</p>
+<p class="v-label">Mood: bold, playful, loud · Type: system serif for display, system sans for text · Icons: Lucide</p></header>
+<div class="v-section"><h2>Signature screen: Home, idle and while feeding</h2><div class="v-pair">
+<div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><div class="bignum num" aria-hidden="true">3</div>
+  <div><p class="eyebrow">Thu 3 Dec</p><h1>meals for Milo today</h1><p class="sub">5 portions · last at 4:10 PM</p></div></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="portion"><span class="plabel">Portions</span><div class="stepper"><button class="icon-btn" aria-label="One portion less"><i data-icon="minus"></i></button><span class="val num" aria-live="polite">2</span><button class="icon-btn" aria-label="One portion more"><i data-icon="plus"></i></button></div></div>
+        <button class="btn block feed"><i data-icon="paw-print"></i> Feed Milo now</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div><div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><div class="bignum num" aria-hidden="true">3</div>
+  <div><p class="eyebrow">Thu 3 Dec</p><h1>meals for Milo today</h1><p class="sub">5 portions · last at 4:10 PM</p></div></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="feedstatus"><strong>Feeding 2 portions…</strong><span class="muted">About 20 seconds left</span></div>
+        <div class="bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"><span style="width:45%"></span></div>
+        <button class="btn block danger feed"><i data-icon="square"></i> Stop</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div></div></div>
+<div class="v-section"><h2>Core components</h2><div class="v-specimen app">
+<div class="spec-col"><button class="btn block">Feed Milo now</button><button class="btn secondary block">Test feed</button><button class="btn outline block">Add a feed time</button>
+ <div class="row"><button class="btn text">Cancel</button><button class="btn danger">Stop</button><button class="btn" disabled>Save</button></div>
+ <div class="row"><button class="chip is-selected">Scheduled</button><button class="chip">By hand</button><button class="chip">Missed</button></div></div>
+<div class="spec-col"><div class="field"><label>Home WiFi</label><div class="control"><input value="PERIQUITO"></div></div>
+ <div class="field is-error"><label>WiFi password</label><div class="control"><input type="password" value="hunter2hunter"></div><span class="help">That password didn't work. Check it and try again.</span></div>
+ <div class="card"><ul class="list"><li class="list-item" style="padding-left:0;padding-right:0"><span class="text"><span class="num">7:00 AM</span><span>2 portions · every day</span></span><label class="switch"><input type="checkbox" checked aria-label="7:00 AM feed on"></label></li>
+ <li class="list-item" style="padding-left:0;padding-right:0"><span class="text"><span class="num">10:00 PM</span><span>1 portion · every day</span></span><label class="switch"><input type="checkbox" aria-label="10:00 PM feed on"></label></li></ul></div></div>
+<div class="spec-col"><div class="callout warning"><i data-icon="clock-alert"></i><div class="body"><strong>The clock isn't set</strong>The schedule is paused until the feeder gets the time from the internet.</div></div>
+ <div class="callout error"><i data-icon="circle-alert"></i><div class="body"><strong>12:30 PM feed was missed</strong>The feeder was switched off.</div></div>
+ <div class="snackbar-host spec-static"><div class="snackbar"><span class="msg">Milo got 2 portions</span><button class="btn text">OK</button></div></div></div>
+<div class="spec-col"><div class="dialog"><h2>Reset WiFi?</h2><p>The feeder will forget your home WiFi and open its own PetFeeder network so you can set it up again. The schedule and log are kept.</p>
+ <div class="actions"><button class="btn text">Cancel</button><button class="btn danger">Reset WiFi</button></div></div></div></div></div>
+<div class="v-section"><h2>Color</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>Contrast (WCAG 2.2 AA)</h2><div data-render="contrast"></div></div>
+<div class="v-section"><h2>Typography</h2><div class="v-card" data-render="type" data-sample="Milo was fed 3 times today"></div></div>
+<div class="v-section"><h2>Shape, elevation, icons</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="house,calendar-clock,history,settings,paw-print,minus,plus,square,wifi,check,clock-alert,circle-alert"></div></div>
+</section>
+<section class="v-section" id="compare"><h2>Side by side</h2><div class="v-pair"><div class="opt-a" data-tokens="opt-a"><p class="v-label">A · Warm Bowl</p><div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><p class="eyebrow">Thursday, 3 December</p><h1>Milo was fed <em>3 times</em> today</h1>
+  <div class="kibbles" role="img" aria-label="5 of 7 planned portions given"><span></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div>
+  <p class="sub">5 portions so far · last at 4:10 PM</p></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="portion"><span class="plabel">Portions</span><div class="stepper"><button class="icon-btn" aria-label="One portion less"><i data-icon="minus"></i></button><span class="val num" aria-live="polite">2</span><button class="icon-btn" aria-label="One portion more"><i data-icon="plus"></i></button></div></div>
+        <button class="btn block feed"><i data-icon="paw-print"></i> Feed Milo now</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div></div><div class="opt-b" data-tokens="opt-b"><p class="v-label">B · Quiet Appliance</p><div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><p class="eyebrow">Milo · Thu 3 Dec</p>
+  <dl class="stats"><div><dt>Feeds today</dt><dd class="num">3</dd></div><div><dt>Portions</dt><dd class="num">5</dd></div><div><dt>Next feed</dt><dd class="num">6:30<small>PM</small></dd></div></dl></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="portion"><span class="plabel">Portions</span><div class="seg5" role="group" aria-label="Portions"><button aria-pressed="false">1</button><button aria-pressed="true">2</button><button aria-pressed="false">3</button><button aria-pressed="false">4</button><button aria-pressed="false">5</button></div></div>
+        <button class="btn block feed"><i data-icon="paw-print"></i> Feed Milo now</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div></div><div class="opt-c" data-tokens="opt-c"><p class="v-label">C · Dinner Bell</p><div class="v-frame" data-viewport="phone"><div class="app home"><header class="topbar"><span class="title">PetFeeder</span><span class="conn"><i data-icon="wifi"></i> petfeeder.local</span></header>
+    <main class="content"><section class="hero"><div class="bignum num" aria-hidden="true">3</div>
+  <div><p class="eyebrow">Thu 3 Dec</p><h1>meals for Milo today</h1><p class="sub">5 portions · last at 4:10 PM</p></div></section><section class="today"><h2 class="sec">Today</h2><ul class="list"><li class="list-item "><span class="time num">7:00 AM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">12:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><i data-icon="check"></i></li><li class="list-item "><span class="time num">4:10 PM</span><span class="text"><span>1 portion</span><span>Fed by hand</span></span><i data-icon="check"></i></li><li class="list-item next"><span class="time num">6:30 PM</span><span class="text"><span>2 portions</span><span>Scheduled</span></span><span class="tag next-tag">Next</span></li></ul></section></main><section class="feedpanel"><div class="portion"><span class="plabel">Portions</span><div class="stepper"><button class="icon-btn" aria-label="One portion less"><i data-icon="minus"></i></button><span class="val num" aria-live="polite">2</span><button class="icon-btn" aria-label="One portion more"><i data-icon="plus"></i></button></div></div>
+        <button class="btn block feed"><i data-icon="paw-print"></i> Feed Milo now</button></section><nav class="bottom-nav" aria-label="Main"><a href="#" aria-current=page><span class="ind"><i data-icon="house"></i></span>Home</a><a href="#"><span class="ind"><i data-icon="calendar-clock"></i></span>Schedule</a><a href="#"><span class="ind"><i data-icon="history"></i></span>Log</a><a href="#"><span class="ind"><i data-icon="settings"></i></span>Settings</a></nav></div></div></div></div></section>
+</div>
+<script>// Viewer runtime for /design output. Config comes from window.DESIGN:
+// { app: "Name", mode: "design" | "options", themes: ["light","dark"], viewports: ["phone","desktop"] }
+(function () {
+  const cfg = Object.assign({ app: "Design", mode: "design", themes: ["light"], viewports: ["phone"] }, window.DESIGN || {});
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const el = (tag, attrs = {}, html = "") => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (html) e.innerHTML = html; return e; };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const tokensById = {};
+  $$('script[type="application/json"]').forEach((s) => { try { tokensById[s.id] = JSON.parse(s.textContent); } catch (e) {} });
+  const tokensFor = (node) => tokensById[(node.closest("[data-tokens]") || {}).dataset?.tokens || "tokens"] || Object.values(tokensById)[0];
+
+  const state = { theme: null, viewport: cfg.viewports[0] };
+
+  function parseHash() {
+    const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
+    const params = new URLSearchParams(query || "");
+    const [page, screen, st] = (path || "").split("/");
+    return { page, screen, state: st, params };
+  }
+  function writeHash(page, screen, st) {
+    const q = new URLSearchParams();
+    if (state.theme) q.set("theme", state.theme);
+    if (cfg.viewports.length > 1) q.set("viewport", state.viewport);
+    const path = [page, screen, st].filter(Boolean).join("/");
+    history.replaceState(null, "", "#" + path + (q.toString() ? "?" + q : ""));
+  }
+
+  function setTheme(t) {
+    state.theme = t;
+    if (t) document.documentElement.dataset.theme = t;
+    $$(".v-theme button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.value === t)));
+  }
+  function setViewport(v) {
+    state.viewport = v;
+    $$(".v-screen .v-frame").forEach((f) => (f.dataset.viewport = v));
+    $$("[data-only]").forEach((n) => (n.hidden = !n.dataset.only.split(/\s+/).includes(v)));
+    $$(".v-viewport button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.value === v)));
+    fitFrames();
+  }
+  function seg(cls, label, values, onPick) {
+    const g = el("div", { class: "v-seg " + cls, role: "group", "aria-label": label });
+    values.forEach((v) => {
+      const b = el("button", { type: "button", "data-value": v }, esc(v[0].toUpperCase() + v.slice(1)));
+      b.addEventListener("click", () => { onPick(v); const r = parseHash(); writeHash(r.page, r.screen, r.state); });
+      g.append(b);
+    });
+    return g;
+  }
+
+  function buildToolbar(host) {
+    const bar = el("header", { class: "v-toolbar" });
+    bar.append(el("span", { class: "v-title" }, esc(cfg.app)));
+    if (cfg.themes.length > 1) bar.append(seg("v-theme", "Theme", cfg.themes, setTheme));
+    if (cfg.mode === "design" && cfg.viewports.length > 1) bar.append(seg("v-viewport", "Viewport", cfg.viewports, setViewport));
+    host.prepend(bar);
+  }
+
+  function buildNav() {
+    const nav = $(".v-nav");
+    if (!nav) return;
+    nav.innerHTML = `<h1>${esc(cfg.app)}</h1>`;
+    let group = null;
+    $$(".v-page").forEach((p) => {
+      const g = p.dataset.group || "";
+      if (g !== group) { group = g; if (g) nav.append(el("div", { class: "v-group" }, esc(g))); }
+      nav.append(el("a", { href: "#" + p.dataset.page, "data-page": p.dataset.page }, esc(p.dataset.title || p.dataset.page)));
+    });
+  }
+
+  function showPage(id) {
+    const pages = $$(".v-page");
+    const target = pages.find((p) => p.dataset.page === id) || pages[0];
+    if (!target) return null;
+    pages.forEach((p) => (p.hidden = p !== target));
+    $$(".v-nav a").forEach((a) => (a.dataset.page === target.dataset.page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    return target;
+  }
+
+  function showState(screen, name) {
+    const states = $$(":scope > .v-stage > .v-frame > .v-state", screen);
+    const target = states.find((s) => s.dataset.state === name) || states[0];
+    states.forEach((s) => (s.hidden = s !== target));
+    $$(":scope > .v-tabs button", screen).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.state === target.dataset.state)));
+    const note = $(":scope > .v-state-note", screen);
+    const t = target.dataset;
+    note.innerHTML = `<strong>${esc(t.label || t.state)}</strong>${t.trigger ? " · <em>Trigger:</em> " + esc(t.trigger) : ""}${t.note ? "<br>" + esc(t.note) : ""}`;
+    $$("[data-overlay]", target).forEach((o) => { if (!o.hasAttribute("data-static")) o.hidden = true; });
+    target.closest(".v-frame").scrollTop = 0;
+    return target.dataset.state;
+  }
+
+  function buildScreens() {
+    $$(".v-screen").forEach((screen) => {
+      const states = $$(":scope > .v-state", screen);
+      const head = el("h2", {}, esc(screen.dataset.title || screen.dataset.screen));
+      const purpose = el("p", { class: "v-purpose" }, esc(screen.dataset.purpose || ""));
+      const tabs = el("div", { class: "v-tabs", role: "group", "aria-label": "States" });
+      const stage = el("div", { class: "v-stage" });
+      const frame = el("div", { class: "v-frame", "data-viewport": state.viewport });
+      const note = el("div", { class: "v-state-note", "aria-live": "polite" });
+      states.forEach((s) => {
+        frame.append(s);
+        const b = el("button", { type: "button", "data-state": s.dataset.state }, esc(s.dataset.label || s.dataset.state));
+        b.addEventListener("click", () => { const st = showState(screen, s.dataset.state); writeHash(screen.closest(".v-page").dataset.page, screen.dataset.screen, st); });
+        tabs.append(b);
+      });
+      stage.append(frame);
+      screen.prepend(head, purpose, tabs, stage, note);
+      showState(screen, states[0] && states[0].dataset.state);
+    });
+  }
+
+  function go(page, screen, st) {
+    const p = showPage(page);
+    if (!p) return;
+    let target = null;
+    if (screen) {
+      target = $$(".v-screen", p).find((s) => s.dataset.screen === screen);
+      if (target) { showState(target, st); target.scrollIntoView({ block: "start" }); }
+    } else window.scrollTo(0, 0);
+    writeHash(p.dataset.page, screen, st);
+  }
+
+  // Prototype interactions: data-goto, data-state-to, data-open, data-close, data-snackbar
+  function wireFlows() {
+    document.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-goto],[data-state-to],[data-open],[data-close],[data-snackbar]");
+      if (!t) return;
+      const frame = t.closest(".v-frame") || document;
+      if (t.dataset.goto) { e.preventDefault(); const [p, s, st] = t.dataset.goto.split("/"); go(p, s, st); return; }
+      if (t.dataset.stateTo) { e.preventDefault(); const screen = t.closest(".v-screen"); const st = showState(screen, t.dataset.stateTo); writeHash(screen.closest(".v-page").dataset.page, screen.dataset.screen, st); return; }
+      if (t.dataset.open) { e.preventDefault(); const o = $(t.dataset.open, frame); if (o) { o.hidden = false; const f = o.querySelector("[autofocus],button,input,a"); if (f) f.focus(); } return; }
+      if (t.dataset.close !== undefined) { e.preventDefault(); const o = t.closest("[data-overlay]"); if (o) o.hidden = true; return; }
+      if (t.dataset.snackbar) {
+        e.preventDefault();
+        const s = $(t.dataset.snackbar, frame);
+        if (!s) return;
+        s.hidden = false;
+        clearTimeout(s._timer);
+        s._timer = setTimeout(() => (s.hidden = true), Number(s.dataset.duration || 5000));
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      $$("[data-overlay]:not([hidden]):not([data-static])").filter((o) => o.dataset.dismissible !== "false").forEach((o) => (o.hidden = true));
+    });
+  }
+
+  // Foundation renderers: <div data-render="primitives|roles|contrast|type|space|radius|elevation|icons">
+  const R = {
+    primitives(t) {
+      return Object.entries(t.primitives).map(([name, ramp]) =>
+        `<div class="v-ramp"><span>${esc(name)}</span>${Object.entries(ramp).map(([k, v]) =>
+          `<div class="v-sw" style="background:${v};color:${lum(v) > 0.4 ? "#000" : "#fff"}">${esc(k)}<br>${esc(v)}</div>`).join("")}</div>`).join("");
+    },
+    roles(t) {
+      return t.themes.map((theme) => {
+        const res = t.resolved[theme], refs = t.roles[theme];
+        const cards = Object.keys(res).filter((r) => !r.startsWith("on-")).map((r) => {
+          const on = res["on-" + r] ? "on-" + r : null;
+          const fg = on ? res[on] : (lum(res[r]) > 0.4 ? "#000" : "#fff");
+          return `<div class="v-role"><div style="background:${res[r]};color:${fg}">${on ? "Aa " : ""}${esc(r)}</div>
+            <div>${esc(r)} ${esc(res[r])} <span style="opacity:.7">${esc(refs[r])}</span>${on ? `<br>${esc(on)} ${esc(res[on])} <span style="opacity:.7">${esc(refs[on])}</span>` : ""}</div></div>`;
+        }).join("");
+        return `<h3>${esc(theme)}</h3><div class="v-roles">${cards}</div>`;
+      }).join("");
+    },
+    contrast(t) {
+      const rows = t.contrast.map((c) => `<tr><td>${esc(c.theme)}</td><td><span class="v-sample" style="background:${c.bgHex};color:${c.fgHex};${c.use === "ui" ? `box-shadow:inset 0 0 0 2px ${c.fgHex};color:${c.fgHex}` : ""}">${c.use === "ui" ? "▢ UI" : "Aa"}</span></td>
+        <td>${esc(c.fg)}</td><td>${esc(c.bg)}</td><td>${esc(c.use)}</td><td><strong>${c.ratio}:1</strong></td><td>${c.required}:1</td>
+        <td><span class="v-badge ${c.pass ? "pass" : "fail"}">${c.pass ? "AA pass" : "Fail"}</span></td></tr>`).join("");
+      return `<div class="v-stage"><table class="v-table"><thead><tr><th>Theme</th><th>Sample</th><th>Foreground</th><th>Background</th><th>Use</th><th>Ratio</th><th>Needs</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    },
+    type(t, node) {
+      const sample = node.dataset.sample || "The quick brown fox jumps over the lazy dog 0123456789";
+      return Object.entries(t.type).map(([name, s]) => `<div class="v-type-row"><div class="v-label">${esc(name)}<br>${s.size}/${s.line} · ${s.weight || 400} · ${esc((t.font[s.font || "body"] || {}).family || "")}${s.tracking ? " · " + s.tracking + "px" : ""}</div>
+        <div class="t-${esc(name)}">${esc(s.sample || sample)}</div></div>`).join("");
+    },
+    space(t) {
+      return Object.entries(t.space).map(([k, v]) => `<div class="v-type-row"><div class="v-label">space-${esc(k)} · ${v}px</div><div><div class="v-bar" style="width:${v}px"></div></div></div>`).join("");
+    },
+    radius(t) {
+      return `<div class="v-specimen">${Object.entries(t.radius).map(([k, v]) => `<figure><div class="v-box" style="border-radius:var(--radius-${esc(k)})"></div><figcaption>radius-${esc(k)} · ${v}px</figcaption></figure>`).join("")}</div>`;
+    },
+    elevation(t) {
+      const levels = Object.keys(t.elevation[t.themes[0]] || {});
+      return `<div class="v-specimen">${levels.map((k) => `<figure><div class="v-elev" style="box-shadow:var(--elevation-${esc(k)})">Level ${esc(k)}</div><figcaption>elevation-${esc(k)}</figcaption></figure>`).join("")}</div>`;
+    },
+    icons(t, node) {
+      const names = (node.dataset.names || "").split(",").map((s) => s.trim()).filter(Boolean);
+      return `<p class="v-label">${esc(t.icons.set || "")} ${esc(t.icons.version || "")}${t.icons.stroke ? " · stroke " + t.icons.stroke : ""}</p><div class="v-icons">${names.map((n) => `<div><i data-icon="${esc(n)}"></i>${esc(n)}</div>`).join("")}</div>`;
+    },
+  };
+  function lum(hex) {
+    const h = hex.replace("#", "").slice(0, 6);
+    const c = [0, 2, 4].map((i) => { const v = parseInt(h.slice(i, i + 2), 16) / 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  }
+  function renderFoundations() {
+    $$("[data-render]").forEach((n) => { const t = tokensFor(n); const fn = R[n.dataset.render]; if (t && fn) n.innerHTML = fn(t, n); });
+  }
+
+  function renderIcons() {
+    $$("i[data-icon]").forEach((i) => {
+      const set = (tokensFor(i).icons || {}).set || "lucide";
+      if (set === "lucide") { i.setAttribute("data-lucide", i.dataset.icon); return; }
+      const span = el("span", { class: set + " " + (i.className || ""), "aria-hidden": "true" }, esc(i.dataset.icon));
+      i.replaceWith(span);
+    });
+    if (window.lucide) window.lucide.createIcons({ attrs: { "aria-hidden": "true" } });
+  }
+
+  function fitFrames() {
+    $$(".v-stage").forEach((stage) => {
+      const f = $(":scope > .v-frame", stage);
+      if (!f) return;
+      f.style.zoom = "";
+      const avail = stage.clientWidth;
+      if (avail && f.offsetWidth > avail) f.style.zoom = String(Math.max(0.4, avail / f.offsetWidth));
+    });
+  }
+
+  function init() {
+    const route = parseHash();
+    const host = $(".v-main") || $(".v-options") || document.body;
+    buildToolbar(host);
+    buildNav();
+    renderFoundations();
+    buildScreens();
+    renderIcons();
+    wireFlows();
+    const preset = route.params.get("theme") || document.documentElement.dataset.theme || null;
+    if (cfg.themes.length > 1) setTheme(preset && cfg.themes.includes(preset) ? preset : (matchMedia("(prefers-color-scheme: dark)").matches && cfg.themes.includes("dark") ? "dark" : cfg.themes[0]));
+    else setTheme(cfg.themes[0]);
+    const vp = route.params.get("viewport");
+    setViewport(vp && cfg.viewports.includes(vp) ? vp : cfg.viewports[0]);
+    if (cfg.mode === "design") go(route.page, route.screen, route.state);
+    fitFrames();
+    addEventListener("resize", fitFrames);
+    addEventListener("hashchange", () => { const r = parseHash(); if (r.params.get("theme")) setTheme(r.params.get("theme")); go(r.page, r.screen, r.state); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();
+</script>
+</html>

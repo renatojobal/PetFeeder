@@ -1,0 +1,108 @@
+/* PetFeeder · Warm Bowl. Feature pieces, tokens only. */
+.list-item .text > * { display: block; }
+.callout svg { flex: none; width: 20px; height: 20px; margin-top: 2px; }
+.field .help svg { flex: none; width: 14px; height: 14px; margin-top: 1px; }
+.topbar { background: var(--color-background); }
+.topbar.root { min-height: 56px; padding: 0 var(--space-4); }
+.topbar.root .title { padding: 0; font: var(--type-headline); }
+.home .topbar.root .title { font: var(--type-title-sm); }
+.bottom-nav { background: var(--color-background); }
+.banner { margin: 0 var(--space-4) var(--space-3); }
+.sec { margin: 0 0 var(--space-1); font: var(--type-label); letter-spacing: var(--type-label-tracking); color: var(--color-on-surface-variant); }
+.page { display: flex; flex-direction: column; gap: var(--space-4); padding-top: 0; }
+.group { background: var(--color-surface-container); border-radius: var(--radius-lg); padding: var(--space-1) var(--space-4); }
+.group .list-item { padding-left: 0; padding-right: 0; min-height: 64px; }
+.group .list-item > svg { flex: none; color: var(--color-on-surface-variant); }
+.is-dim { opacity: .45; }
+.danger-row, .danger-row .text > :first-child { color: var(--color-error); }
+.footnote { margin: 0; text-align: center; font: var(--type-caption); color: var(--color-on-surface-variant); }
+.snackbar-host.above-nav { bottom: 76px; }
+.home .snackbar-host { bottom: 256px; }
+
+/* Home */
+.conn { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--type-caption); color: var(--color-on-surface-variant); }
+.conn svg { width: 14px; height: 14px; }
+.conn.off { color: var(--color-error); }
+.home .content { display: flex; flex-direction: column; gap: var(--space-5); padding-top: 0; }
+.hero h1 { margin: var(--space-1) 0 var(--space-3); font: var(--type-display); letter-spacing: var(--type-display-tracking); overflow-wrap: anywhere; }
+.hero h1 em { font-style: normal; color: var(--color-primary); }
+.eyebrow, .sub { margin: 0; color: var(--color-on-surface-variant); }
+.eyebrow { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.kibbles { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: var(--space-3); }
+.kibbles span { width: 26px; height: 14px; border-radius: var(--radius-full); background: var(--color-primary); }
+.kibbles span.off { background: var(--color-surface-container-high); }
+.today { background: var(--color-surface-container); border-radius: var(--radius-lg); padding: var(--space-3) var(--space-4) var(--space-1); }
+.today .list-item { padding-left: 0; padding-right: 0; }
+.time { width: 80px; flex: none; font: var(--type-title-sm); }
+.today .next .time { color: var(--color-on-surface-variant); }
+.next-tag { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.today .list-item > svg { flex: none; color: var(--color-on-surface-variant); }
+.today .missed > svg, .log-day .missed .row-icon { color: var(--color-error); }
+.feedpanel { display: grid; gap: var(--space-3); margin: 0 var(--space-3) var(--space-3); padding: var(--space-4); border-radius: var(--radius-xl); background: var(--color-surface-container-high); }
+.portion { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.plabel { font: var(--type-title-sm); }
+.stepper { display: flex; align-items: center; gap: var(--space-2); }
+.stepper .icon-btn { box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.stepper .icon-btn[disabled] { box-shadow: inset 0 0 0 1px var(--color-outline-variant); color: var(--color-outline-variant); cursor: not-allowed; }
+.stepper .val { min-width: 44px; text-align: center; font: var(--type-headline); }
+.btn.feed { min-height: 64px; font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.feedstatus { display: grid; gap: 2px; }
+.feedstatus strong { font: var(--type-title-sm); }
+.bar { height: 8px; border-radius: var(--radius-full); background: var(--color-outline-variant); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--color-primary); }
+
+/* Log */
+.log-day { padding-top: var(--space-2); }
+.row-icon { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--color-surface-container-high); color: var(--color-on-surface-variant); }
+.row-icon svg { width: 20px; height: 20px; }
+.day-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); margin: 0 0 var(--space-2); }
+.day-head strong { font: var(--type-title); }
+.day-head span { font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+
+/* Setup wizard and PIN */
+.wizard .content { display: flex; flex-direction: column; gap: var(--space-5); padding-top: var(--space-4); }
+.wizard h1 { margin: 0; font: var(--type-headline); overflow-wrap: anywhere; }
+.wizard .lead { margin: var(--space-1) 0 0; color: var(--color-on-surface-variant); }
+.wizard .foot { padding: var(--space-4); display: grid; gap: var(--space-2); }
+.steps { display: flex; gap: 6px; padding: var(--space-4) var(--space-4) 0; }
+.steps span { flex: 1; height: 4px; border-radius: var(--radius-full); background: var(--color-outline-variant); }
+.steps span.on { background: var(--color-primary); }
+.center { align-items: center; text-align: center; justify-content: center; }
+.pin { display: flex; gap: var(--space-3); justify-content: center; }
+.pin span { width: 56px; height: 64px; border-radius: var(--radius-md); display: grid; place-items: center; background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-outline); }
+.pin span.on::after { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--color-on-surface); }
+.pin span.cur { box-shadow: inset 0 0 0 2px var(--color-primary); }
+.pin.is-error span { box-shadow: inset 0 0 0 2px var(--color-error); }
+.pin-msg { margin: 0; display: flex; justify-content: center; align-items: center; gap: var(--space-1); font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.pin-msg.err { color: var(--color-error); }
+.pin-msg svg { width: 16px; height: 16px; }
+.addr { display: grid; gap: var(--space-1); text-align: center; }
+.addr strong { font: var(--type-headline); color: var(--color-primary); overflow-wrap: anywhere; }
+.art { width: 160px; height: 120px; }
+.howto { margin: 0; padding-left: var(--space-5); display: grid; gap: var(--space-2); text-align: left; }
+
+/* Settings */
+.sizeval { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.slider { display: grid; gap: var(--space-1); }
+.slider input[type="range"] { width: 100%; height: var(--size-touch); margin: 0; accent-color: var(--color-primary); }
+.slider .ends { display: flex; justify-content: space-between; font: var(--type-caption); color: var(--color-on-surface-variant); }
+.spec-static { position: static; }
+.spec-col { display: grid; gap: var(--space-3); width: 320px; align-content: start; }
+.v-specimen.app { flex-direction: row; min-height: 0; gap: var(--space-6); }
+.v-specimen .bottom-nav { position: static; width: 358px; }
+
+/* The feed panel stays reachable however long today's list gets */
+.home .feedpanel { position: sticky; bottom: 76px; z-index: 4; box-shadow: var(--elevation-2); }
+/* Direct Home (Feed by hand, on the feeder's own network) has no tabs under the panel */
+.direct .feedpanel { bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); margin-bottom: calc(var(--space-3) + env(safe-area-inset-bottom)); }
+.home.direct .snackbar-host { bottom: 204px; }
+/* ... except on a short screen, where a pinned panel would leave one row of Today in view: there it is the last
+   thing on the page, right after the list */
+@media (max-height: 600px) { .home .feedpanel { position: static; box-shadow: none; } }
+/* The viewer's window is not the phone: a state marked "short" is drawn in a 320 x 568 frame with the same rule. */
+.v-frame:has(> .v-state.short:not([hidden])) { width: 320px; height: 568px; }
+.short .home .feedpanel { position: static; box-shadow: none; }
+
+/* Screens fill the phone frame so bottom bars sit at the bottom */
+.v-frame > .v-state { display: flex; flex-direction: column; }
+.v-frame > .v-state > .app { flex: 1; }

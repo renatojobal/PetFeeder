@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "name": "Warm Bowl",
+  "rationale": "Warm and friendly: feels like a household product that knows your cat.",
+  "themes": [
+   "dark"
+  ]
+ },
+ "primitives": {
+  "color": {
+   "red": {
+    "100": "#fde3e1",
+    "300": "#f4a29b",
+    "800": "#7a1810",
+    "900": "#4d0f0a"
+   },
+   "amber": {
+    "100": "#fdf0d0",
+    "300": "#f2c46b",
+    "800": "#6b4a07",
+    "900": "#3d2a04"
+   },
+   "green": {
+    "100": "#dcf3e2",
+    "300": "#86d19c",
+    "800": "#1d5631",
+    "900": "#10331c"
+   },
+   "blue": {
+    "100": "#dde9fb",
+    "300": "#93b8ef",
+    "800": "#1b3f73",
+    "900": "#0f2645"
+   },
+   "neutral": {
+    "100": "#f2e9df",
+    "300": "#cdbfb1",
+    "400": "#a59687",
+    "700": "#4b4037",
+    "800": "#342b24",
+    "850": "#29221c",
+    "900": "#201a15",
+    "950": "#17120e"
+   },
+   "apricot": {
+    "100": "#fde6d0",
+    "200": "#f9cfa8",
+    "300": "#f4b27a",
+    "600": "#96500f",
+    "800": "#6a3d14",
+    "900": "#3f2209"
+   }
+  }
+ },
+ "color": {
+  "dark": {
+   "background": "{neutral.950}",
+   "on-background": "{neutral.100}",
+   "surface": "{neutral.900}",
+   "on-surface": "{neutral.100}",
+   "on-surface-variant": "{neutral.300}",
+   "surface-container": "{neutral.850}",
+   "surface-container-high": "{neutral.800}",
+   "outline": "{neutral.400}",
+   "outline-variant": "{neutral.700}",
+   "primary": "{apricot.300}",
+   "on-primary": "{apricot.900}",
+   "primary-container": "{apricot.800}",
+   "on-primary-container": "{apricot.100}",
+   "error": "{red.300}",
+   "on-error": "{red.900}",
+   "error-container": "{red.800}",
+   "on-error-container": "{red.100}",
+   "warning-container": "{amber.800}",
+   "on-warning-container": "{amber.100}",
+   "success-container": "{green.800}",
+   "on-success-container": "{green.100}",
+   "info-container": "{blue.800}",
+   "on-info-container": "{blue.100}",
+   "inverse-surface": "{neutral.100}",
+   "on-inverse-surface": "{neutral.900}",
+   "inverse-primary": "{apricot.600}",
+   "focus-ring": "{apricot.200}",
+   "scrim": "#000000"
+  }
+ },
+ "contrast": [
+  {
+   "fg": "on-surface-variant",
+   "bg": [
+    "surface-container",
+    "surface-container-high"
+   ],
+   "use": "text"
+  },
+  {
+   "fg": "primary",
+   "bg": [
+    "background",
+    "surface-container"
+   ],
+   "use": "text"
+  }
+ ],
+ "font": {
+  "display": {
+   "family": "ui-rounded",
+   "fallback": "'SF Pro Rounded', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  },
+  "body": {
+   "family": "system-ui",
+   "fallback": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  }
+ },
+ "type": {
+  "display": {
+   "font": "display",
+   "size": 34,
+   "line": 40,
+   "weight": 700,
+   "tracking": -0.3
+  },
+  "headline": {
+   "font": "display",
+   "size": 24,
+   "line": 30,
+   "weight": 700,
+   "tracking": 0
+  },
+  "title": {
+   "font": "display",
+   "size": 18,
+   "line": 24,
+   "weight": 700,
+   "tracking": 0
+  },
+  "title-sm": {
+   "font": "body",
+   "size": 16,
+   "line": 22,
+   "weight": 600,
+   "tracking": 0
+  },
+  "body": {
+   "font": "body",
+   "size": 16,
+   "line": 24,
+   "weight": 400,
+   "tracking": 0
+  },
+  "body-sm": {
+   "font": "body",
+   "size": 14,
+   "line": 20,
+   "weight": 400,
+   "tracking": 0
+  },
+  "label": {
+   "font": "body",
+   "size": 14,
+   "line": 20,
+   "weight": 600,
+   "tracking": 0.1
+  },
+  "caption": {
+   "font": "body",
+   "size": 12,
+   "line": 16,
+   "weight": 500,
+   "tracking": 0.2
+  }
+ },
+ "space": {
+  "1": 4,
+  "2": 8,
+  "3": 12,
+  "4": 16,
+  "5": 20,
+  "6": 24,
+  "8": 32,
+  "10": 40,
+  "12": 48
+ },
+ "radius": {
+  "sm": 8,
+  "md": 14,
+  "lg": 20,
+  "xl": 28,
+  "full": 9999
+ },
+ "size": {
+  "control": 52,
+  "touch": 48
+ },
+ "elevation": {
+  "dark": {
+   "1": "0 1px 2px rgba(0,0,0,.5)",
+   "2": "0 4px 12px rgba(0,0,0,.55)",
+   "3": "0 10px 30px rgba(0,0,0,.6)"
+  }
+ },
+ "icons": {
+  "set": "lucide",
+  "version": "0.460.0",
+  "stroke": 2
+ }
+}
